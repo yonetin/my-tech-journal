@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-09",
+  "articles": [
+    {
+      "id": "https://dev.classmethod.jp/articles/miou-fake-mcp-servers-startup-execution/",
+      "url": "https://dev.classmethod.jp/articles/miou-fake-mcp-servers-startup-execution/",
+      "title": "ツールの承認より前に情報窃取が動いていた。「MIOU」と呼ばれる偽 MCP サーバーに学ぶ、入れる前と入れた後に確かめること",
+      "source": "DevelopersIO",
+      "published": "2026-12-09",
+      "category": "セキュリティ",
+      "tags": [
+        "MCP",
+        "サプライチェーン",
+        "情報窃取"
+      ],
+      "summary": "偽MCPサーバーの起動時に、ツール承認に先立ってWindows向け情報窃取マルウェアが動いた事例を解説。",
+      "reason": "ツール承認で守れる範囲を見直し、MCPの導入前後に確認すべき設定を点検できる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/202612-organizations-invitation-otp-verification/",
+      "url": "https://dev.classmethod.jp/articles/202612-organizations-invitation-otp-verification/",
+      "title": "[アップデート] AWS Organizations の招待を承諾するときにワンタイムパスコードの入力が必要になったので試してみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-08",
+      "category": "認証",
+      "tags": [
+        "AWS Organizations",
+        "OTP",
+        "アカウント管理"
+      ],
+      "summary": "AWS Organizationsの招待承諾に必須となったワンタイムパスコードを、管理コンソールで検証。",
+      "reason": "組織にアカウントを追加する際の認証手順が変わるため、運用手順の更新に直結する。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN33436631/",
+      "url": "https://jvn.jp/jp/JVN33436631/",
+      "title": "複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
+      "source": "JVN",
+      "published": "2026-12-08",
+      "category": "脆弱性",
+      "tags": [
+        "Android",
+        "Verified Boot",
+        "署名鍵"
+      ],
+      "summary": "複数のLenovo製タブレットのAndroid Verified Bootで、公開済みのテスト用鍵が使われている。",
+      "reason": "端末の起動時検証を支える鍵の問題で、対象機種を使う組織の端末管理に関わる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/amplify-gen3-authorization/",
+      "url": "https://dev.classmethod.jp/articles/amplify-gen3-authorization/",
+      "title": "Amplify Gen3で親テナントから子テナントのデータを参照する認可をRLSで実装してみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-08",
+      "category": "認可",
+      "tags": [
+        "AWS Amplify",
+        "RLS",
+        "マルチテナント"
+      ],
+      "summary": "Amplify Gen3のデータ認可をGen2と比較し、親テナントによる子テナントデータの参照をRLSで実装。",
+      "reason": "世代間の違いを踏まえ、テナント階層に沿ったデータ参照権限の設計を検討できる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/reinvent2026-sec416-ai-agent-merge-gate/",
+      "url": "https://dev.classmethod.jp/articles/reinvent2026-sec416-ai-agent-merge-gate/",
+      "title": "[レポート] AI エージェントをコードのセキュリティレビューに組み込むワークショップに参加しました #SEC416 #AWSreInvent",
+      "source": "DevelopersIO",
+      "published": "2026-12-08",
+      "category": "開発セキュリティ",
+      "tags": [
+        "AIエージェント",
+        "コードレビュー",
+        "マージゲート"
+      ],
+      "summary": "AIによるコードのセキュリティレビューを、前後のルールとポリシーで制御するマージゲートを解説。",
+      "reason": "AIの指摘を活用しながら、マージ可否を決定論的なルールで管理する設計を学べる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/okta-gws-multihop-sso/",
+      "url": "https://dev.classmethod.jp/articles/okta-gws-multihop-sso/",
+      "title": "OktaでGoogle Workspaceにログインさせたら、GoogleをIdPにしているSaaSもOkta経由になるか試してみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-08",
+      "category": "認証",
+      "tags": [
+        "Okta",
+        "Google Workspace",
+        "SSO"
+      ],
+      "summary": "Google Workspaceの認証をOktaに委ねた場合に、GoogleをIdPとするSaaSのログインがどう動くかを検証。",
+      "reason": "多段SSOの認証経路を把握し、IdP変更が連携先SaaSのログインに与える影響を確認する材料になる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/re2026-aim3314/",
+      "url": "https://dev.classmethod.jp/articles/re2026-aim3314/",
+      "title": "AWS Greenlightとは？AIエージェントの行動を自動推論で縛る新サービスをワークショップで試してみた #AWSreInvent",
+      "source": "DevelopersIO",
+      "published": "2026-12-08",
+      "category": "AIセキュリティ",
+      "tags": [
+        "AIエージェント",
+        "AWS Greenlight",
+        "自動推論"
+      ],
+      "summary": "AWS Greenlightと自動推論チェックで、AIエージェントの判断と行動を制御する二層構成を検証。",
+      "reason": "エージェントの動作をどこまで制限できるか、検証で触れられた限界も含めて設計の参考にできる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/myan-aws-mulitac-sc-20261208/",
+      "url": "https://dev.classmethod.jp/articles/myan-aws-mulitac-sc-20261208/",
+      "title": "Organizations の宣言型ポリシーでGuardDuty・Security Hub CSPM・Amazon Inspector を有効化してみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-08",
+      "category": "クラウドセキュリティ",
+      "tags": [
+        "AWS Organizations",
+        "宣言型ポリシー",
+        "マルチアカウント"
+      ],
+      "summary": "宣言型ポリシーでGuardDuty、Security Hub CSPM、Amazon Inspectorを組織全体に有効化する手順を紹介。",
+      "reason": "AWSの複数アカウントに共通のセキュリティ設定を適用する際、具体的な手順を参照できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/08/2000003803/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003803/",
+      "title": "Cygames「ウマ娘」「グラブル」などメンテで緊急停止 サーバ管理会社への不正アクセスで",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-08",
+      "category": "インシデント",
+      "tags": [
+        "データセンター",
+        "管理サーバー",
+        "サービス停止"
+      ],
+      "summary": "データセンター事業者の管理サーバーに不正アクセスの痕跡が見つかり、複数のゲームが緊急停止した。",
+      "reason": "委託先の管理基盤で起きたインシデントが、利用企業のサービス停止に波及した事例として押さえたい。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/08/2000003823/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003823/",
+      "title": "「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-08",
+      "category": "インシデント",
+      "tags": [
+        "不正アクセス",
+        "個人情報漏えい",
+        "データ保持"
+      ],
+      "summary": "通販サイトへの不正アクセスで、退会者を含む約960万件の会員情報が流出。うち約408万件は注文情報。",
+      "reason": "漏えいの規模に加え、退会後の会員情報や注文情報の保持方針を考える材料になる。"
+    }
+  ]
+}
