@@ -1,0 +1,11 @@
+[
+  { "source": "Publickey", "url": "https://www.publickey1.jp/atom.xml" },
+  { "source": "ITmedia NEWS", "url": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml" },
+  { "source": "JPCERT/CC", "url": "https://www.jpcert.or.jp/rss/jpcert.rdf" },
+  { "source": "JVN", "url": "https://jvn.jp/rss/jvn.rdf" },
+  { "source": "IPA", "url": "https://www.ipa.go.jp/security/alert-rss.rdf" },
+  { "source": "DevelopersIO", "url": "https://dev.classmethod.jp/feed/" },
+  { "source": "IIJ Engineers Blog", "url": "https://eng-blog.iij.ad.jp/feed/" },
+  { "source": "GMO Flatt Security Blog", "url": "https://blog.flatt.tech/rss" },
+  { "source": "メルカリエンジニアリングブログ", "url": "https://engineering.mercari.com/blog/feed.xml" }
+]

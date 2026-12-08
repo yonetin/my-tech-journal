@@ -1,0 +1,14 @@
+{
+  "name": "my-tech-journal",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "ajv": "8.20.0",
+    "saxes": "6.0.0"
+  }
+}
