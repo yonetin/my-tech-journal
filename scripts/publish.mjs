@@ -81,6 +81,12 @@ export function publicationGit(root) {
         || git(['status', '--porcelain'], '作業ツリー確認')) {
         throw new Error('公開には main ブランチとクリーンな作業ツリーが必要です');
       }
+      try {
+        git(['var', 'GIT_AUTHOR_IDENT'], '作者情報確認');
+        git(['var', 'GIT_COMMITTER_IDENT'], 'コミッター情報確認');
+      } catch {
+        throw new Error('Git の作者情報を確認できません。公開前に user.name と user.email を設定してください');
+      }
       git(['fetch', 'origin', 'main'], 'origin/main 取得');
       if (git(['rev-parse', 'HEAD'], 'HEAD 確認') !== git(['rev-parse', 'FETCH_HEAD'], 'リモート先端確認')) {
         throw new Error('ローカル main と origin/main の先端が一致しません');
