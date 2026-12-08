@@ -7,6 +7,7 @@ import { runInNewContext } from 'node:vm';
 import { collectCandidates, collectFeeds, parseFeed } from '../scripts/collect.mjs';
 import { runDaily } from '../scripts/daily.mjs';
 import { editCandidates } from '../scripts/edit.mjs';
+import { retryNetwork } from '../scripts/retry.mjs';
 import { checkEdition, checkIndex, makeEdition } from '../scripts/validate.mjs';
 
 const now = Date.parse('2026-12-10T09:00:00+09:00');
@@ -69,11 +70,29 @@ test('一部の RSS 障害をログに残して継続し、全件失敗では停
   const feeds = [{ source, url: base }, { source: '停止中', url: base + '/failed' }];
   const logs = [];
   const collect = feeds => collectFeeds(feeds, line => logs.push(line), async url =>
-    url === base ? new Response(rss()) : new Response('unavailable', { status: 503 }));
+    url === base ? new Response(rss()) : new Response('unavailable', { status: 410 }));
   assert.equal((await collect(feeds)).length, 1);
   assert.ok(logs.some(line => line.includes('成功')));
-  assert.ok(logs.some(line => line.includes('HTTP 503')));
+  assert.ok(logs.some(line => line.includes('HTTP 410')));
   await assert.rejects(collect(feeds.slice(1)), /一つも取得/);
+});
+
+test('通信障害の再試行は最大3回で、認証や利用枠のエラーでは再試行しない', async () => {
+  const sleeps = [];
+  const attempts = [];
+  let calls = 0;
+  const transient = Object.assign(new Error('HTTP 503'), { retryable: true });
+  await assert.rejects(retryNetwork(() => {
+    calls++;
+    throw transient;
+  }, n => attempts.push(n), ms => sleeps.push(ms)), /503/);
+  assert.equal(calls, 3);
+  assert.deepEqual(attempts, [2, 3]);
+  assert.deepEqual(sleeps, [2000, 5000]);
+  for (const code of [401, 403, 429]) {
+    await assert.rejects(retryNetwork(() => { throw Error('HTTP ' + code); },
+      () => assert.fail('Unexpected retry')), new RegExp(String(code)));
+  }
 });
 
 test('24時間と7日の境界、過去号、同一 URL・タイトル・脆弱性を判定する', () => {
@@ -171,6 +190,29 @@ test('候補または掲載対象がゼロの場合はファイルを生成し�
   await runDaily({ ...options, collect: async () => [], edit: () => assert.fail('空の候補を送った') });
   await runDaily({ ...options, collect: async () => [candidate(1)], edit: async () => ({ articles: [] }) });
   assert.deepEqual((await readdir(data)).sort(), [filename, 'index.json']);
+});
+
+test('同じアーカイブの同時更新を拒否する', async t => {
+  const { repository } = await archiveFixture(t);
+  const entered = Promise.withResolvers();
+  const release = Promise.withResolvers();
+  const options = { repository, now, mode: '--write', log: () => {} };
+  const first = runDaily({
+    ...options, collect: async () => {
+      entered.resolve();
+      await release.promise;
+      return [];
+    }
+  });
+  try {
+    await Promise.race([entered.promise, first]);
+    await assert.rejects(runDaily({
+      ...options, collect: () => assert.fail('Second writer acquired lock')
+    }), /別の更新処理/);
+  } finally {
+    release.resolve();
+    await first;
+  }
 });
 
 test('Viewer は再読み込みで一覧と号を再検証し、新しい日付を選ぶ', async () => {

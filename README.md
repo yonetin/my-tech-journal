@@ -20,6 +20,8 @@ Windows PC で、RSS 収集 → Codex CLI による選定・要約・推薦 → 
 | `data/2026-12-06.json`、`data/2026-12-08.json` | 試験配信データ。順に10件、8件 |
 | `data/2026-12-07.json` | 一貫動作試験で遡及配信した号。10件 |
 | `run-daily.ps1`、`scripts/daily.mjs` | Windows 向けの入口と処理の実行順序 |
+| `register-task.ps1`、`unregister-task.ps1`、`scripts/scheduled.mjs` | タスクの登録・解除と、タスクから起動するログ付きランナー |
+| `scripts/retry.mjs` | 一時的な通信障害に対する上限付き再試行 |
 | `scripts/collect.mjs`、`scripts/edit.mjs` | RSS・Atom の収集と Codex CLI による編集 |
 | `scripts/validate.mjs`、`scripts/publish.mjs` | JSON の検証、ローカル保存、Git 公開 |
 | `config/feeds.json`、`config/editor.md`、`config/editor.schema.json` | 媒体設定、編集方針、AI 出力の構造 |
@@ -133,13 +135,13 @@ Codex は非対話・読み取り専用サンドボックスで、候補 ID と�
 
 ### 公開エラーからの復旧
 
-commit に失敗した場合はローカルの生成差分を確認してください。push に失敗した場合は、ローカルに残った commit が対象の号と一覧だけを含むこととリモートの状態を確認して、必要なら push を再試行します。同日版の再生成は行われません。強制終了後に一覧にない号が残った場合は処理が停止するため、当該ファイルと一覧を確認して整合性を戻してください。同じリポジトリの実行が全て停止した後、一時ロックが残っていればエラーに表示されたディレクトリを確認してください。
+commit に失敗した場合は、ローカルに残った号と一覧の差分を確認してください。push に失敗した場合は、同日中に通常の公開処理を再実行すると、リモートの先端を親とする同日分の公開コミット1件の内容を検証し、push を再試行します。翌日以降に残った未送信コミット、作業ツリーの変更、リモートとの分岐がある場合は処理が停止します。対象の号と一覧だけがコミットに含まれることを確認し、リモートの状態を確認して復旧してください。強制終了後に一覧にない号が残った場合は公開を停止するため、当該ファイルと一覧の整合性を確認してください。Windows の更新ロックはプロセス終了時に OS が解放します。
 
 ## 検証状況
 
 - ローカルテストでは RSS・Atom、取得障害、期間の境界、重複、AI 出力、JSON 検証、空の結果、dry-run、ローカル保存、同日再実行、Viewer の再取得を確認します。
 - 公式フィード9件と実際の Codex CLI を使った dry-run では、一時アーカイブを対象に10記事の生成・検証に成功しました。実データの当日号はすでに登録されており、通常の実行では同日スキップを確認できます。
-- GitHub への書き込み認証、push、GitHub Pages での反映は下記の遡及配信で確認しました。タスク スケジューラへの登録と無人実行は未検証です。
+- GitHub への書き込み認証、push、GitHub Pages での反映は下記の遡及配信で確認しました。タスク スケジューラの検証結果は「Windows での定期無人実行」に記載しています。
 
 ### 一貫動作試験（2026-12-08 実施、2026-12-07 号）
 
@@ -155,6 +157,54 @@ commit に失敗した場合はローカルの生成差分を確認してくだ�
 | 問題・対応 | push 直後の最初の確認では7日号が HTTP 404。再確認で HTTP 200 となったためコード変更なし。Git の作者情報は既存コミットと同じ値をこの試験のコミットに指定 |
 | 人間の介入 | 試験開始後の追加操作なし。GitHub 認証は試験前に完了済み |
 
-定期無人実行に向けて、Git の作者情報を実行ユーザーに設定し、タスク実行時にも GitHub と Codex の認証が利用できることを確認します。Windows タスク スケジューラでの実行、終了コードとログの収集、失敗時の再試行は未検証です。
+## Windows での定期無人実行
+
+`MyTechJournal-Daily` は Windows のタイムゾーン `Tokyo Standard Time` で毎朝6時に起動します。現在の Windows ユーザーのログオンセッションで標準権限として動き、登録時に解決した Node.js、Git、`codex.cmd` のパスを使用します。作業ディレクトリはリポジトリで、タスクは PowerShell プロファイルや対話入力を介さず Node.js を直接起動します。
+
+PC 停止などで朝6時を過ぎた場合に備え、開始可能になった時点での起動を有効にし、同じユーザーのログオン時にもタスクを起動します。ログオン時にまだ朝6時前なら、その処理は正常終了します。起動した日の号だけを対象にし、既に公開済みなら正常終了します。過去の欠号は自動生成しません。ログオフ中はこの登録方式では実行できず、次のログオンが必要です。
+
+タスクは同時起動を無視し、公開処理にもリポジトリ単位の更新ロックがあります。実行上限は40分です。短時間の通信障害と一部のHTTP 5xxは最大3回まで試行します。認証・利用枠・JSON検証のエラーを繰り返し送信しません。JSON 検証に失敗した場合は公開せず、push 成功後の Viewer への反映は GitHub Pages のデプロイとキャッシュ更新を待ちます。
+
+### 登録・解除と手動起動
+
+リポジトリを開いた PowerShell で実行します。事前に `npm.cmd ci` を実行し、Git の `user.name` と `user.email` をリポジトリまたは実行ユーザーに設定します。実行ファイルの場所が変わった場合はタスクを再登録します。
+
+```powershell
+.\register-task.ps1
+Start-ScheduledTask -TaskName MyTechJournal-Daily
+Get-ScheduledTaskInfo -TaskName MyTechJournal-Daily
+.\unregister-task.ps1
+```
+
+既に当日号がある日に認証や AI 編集まで確認する場合は、試験専用タスクを使用します。Git の認証確認は `git push --dry-run`、AI 生成と JSON 検証は一時アーカイブの dry-run で行います。
+
+```powershell
+.\register-task.ps1 -Test
+Start-ScheduledTask -TaskName MyTechJournal-Daily-Check
+Get-ScheduledTaskInfo -TaskName MyTechJournal-Daily-Check
+# 試験の終了後
+.\unregister-task.ps1 -Test
+```
+
+### ログと障害時の復旧
+
+`%LOCALAPPDATA%\MyTechJournal\logs` に JST の日付で通常の `YYYY-MM-DD.log` と試験用の `YYYY-MM-DD-check.log` を保存します。開始・終了時刻、標準出力、標準エラー、終了コードを記録し、次の実行時に30日を過ぎたログを削除します。ファイルはリポジトリの外にあります。
+
+```powershell
+$journalLogDate = Get-Date -Format yyyy-MM-dd
+Get-Content (Join-Path $env:LOCALAPPDATA "MyTechJournal\logs\$journalLogDate.log") -Encoding UTF8 -Tail 40
+```
+
+- ログがない場合は `Get-ScheduledTaskInfo` の `LastTaskResult`、タスクの実行ユーザー、起動コマンドを確認します。
+- 認証期限が切れた場合は、タスクと同じ Windows ユーザーで ChatGPT は `codex.cmd login`、GitHub は `git credential-manager github login --browser` を実行します。認証完了後に試験用タスクを再実行します。
+- 公開が途中で失敗した場合は上の「公開エラーからの復旧」に従います。push 成功後にまだ表示されない場合は GitHub Pages のデプロイ状況と公開サイトの `data/index.json` を確認します。
+
+### タスク試験結果（2026-12-08、JST）
+
+- 実際に登録した通常タスクをログオン中に手動起動し、既存の12月8日号をスキップして終了コード0で完了しました。
+- 試験用タスクもログオン中に手動起動し、Node.js 26.14.0、Codex CLI 0.174.0、Git の作者・コミッター設定、GitHub への dry-run push を確認しました。RSS 9媒体の取得と ChatGPT の既存認証を使った10件の JSON 生成・検証が成功し、終了コードは0でした。
+- 通常・試験双方のログと、30日経過ログの削除を確認しました。通常・試験起動による記事更新や push は発生していません。
+- 自動テスト10件が成功しました。一時 Git リポジトリでは、同日号の未送信コミットだけが一度 push されることも確認しました。
+- ログオフ中の実行、実際の電源断やスリープからの復帰試験、朝6時のトリガーによる当日号の実公開は未検証です。ログオフ中の運用を有効にするには、別途 Windows の資格情報を使う登録方式と、同じ状態での ChatGPT・GitHub 認証の検証が必要です。
 
 商品割引情報などへの転用では、対象媒体と編集ポリシーを外部ファイルで管理する構成を活用し、追加の共通化は次の媒体の要件が具体化した時点で検討します。

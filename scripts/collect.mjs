@@ -1,4 +1,5 @@
 import { SaxesParser } from 'saxes';
+import { retryNetwork } from './retry.mjs';
 
 const HOUR = 60 * 60 * 1000;
 const MAX_FEED_BYTES = 8 * 1024 * 1024;
@@ -125,7 +126,9 @@ async function fetchFeed(url, fetcher) {
   });
   if (!response.ok) {
     await response.body?.cancel();
-    throw new Error('HTTP ' + response.status);
+    const failure = new Error('HTTP ' + response.status);
+    failure.retryable = [408, 502, 503, 504].includes(response.status);
+    throw failure;
   }
   if (response.url && !canonicalUrl(response.url)) {
     await response.body?.cancel();
@@ -151,7 +154,16 @@ export async function collectFeeds(feeds, log, fetcher = fetch) {
       return null;
     }
     try {
-      const { xml, base } = await fetchFeed(url, fetcher);
+      const { xml, base } = await retryNetwork(async () => {
+        try {
+          return await fetchFeed(url, fetcher);
+        } catch (error) {
+          if (error.name === 'TimeoutError' || /^(?:UND_ERR_(?:CONNECT_TIMEOUT|SOCKET)|EAI_AGAIN|ECONNRESET|ETIMEDOUT)$/.test(error.cause?.code || '')) {
+            error.retryable = true;
+          }
+          throw error;
+        }
+      }, attempt => log('RSS 再試行 ' + source + ' (' + attempt + '/3)'));
       const articles = parseFeed(xml, source, base);
       log('RSS 成功 ' + source + ' (' + articles.length + ' 件)');
       return articles;
