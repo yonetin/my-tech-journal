@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-08",
+  "provisional": true,
+  "articles": [
+    {
+      "id": "https://jvn.jp/jp/JVN95360045/index.html",
+      "title": "Tera Termにおける複数の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-08",
+      "url": "https://jvn.jp/jp/JVN95360045/index.html",
+      "category": "脆弱性",
+      "tags": [
+        "脆弱性",
+        "セキュリティ",
+        "ネットワーク"
+      ],
+      "summary": "Tera Termの複数の脆弱性がJVNで公表された。",
+      "reason": "管理端末に導入されるSSHクライアントの資産管理と更新状況を確認したい。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力　スキルや指示を持ち運べるように",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-08",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "AIエージェント",
+        "認証認可"
+      ],
+      "summary": "4社がエージェント間で知識やスキルを再利用するための協力を発表。",
+      "reason": "MCPやAGENTS.mdを軸に、共有情報と非公開情報の境界を考える材料。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/08/2000003807/",
+      "title": "エレコムの健康アプリ、最大40万人の体重など漏えいのおそれ　アクセス制御に不備　約3年半にわたり",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-08",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003807/",
+      "category": "セキュリティ",
+      "tags": [
+        "認証認可",
+        "セキュリティ"
+      ],
+      "summary": "クラウドのアクセス制御不備で健康データの閲覧や変更が可能な状態だった。",
+      "reason": "利用者間のアクセス制御テストと監査ログの保存期間を見直す事例。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
+      "title": "AIにクレカ番号、渡せますか？　“日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-08",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
+      "category": "AI",
+      "tags": [
+        "AIエージェント",
+        "認証認可"
+      ],
+      "summary": "スマートバンクがAIによる買い物に向けた専用カードを開発。",
+      "reason": "エージェントに決済権限を委譲する際の制御設計に注目したい。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/08/2000003815/",
+      "title": "カゴヤの電源障害、原因は安全装置の設定不備　落雷がきっかけ",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-08",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003815/",
+      "category": "企業IT",
+      "tags": [
+        "企業IT",
+        "クラウド"
+      ],
+      "summary": "落雷を契機とした電源障害について、安全装置の設定不備が原因と報じられた。",
+      "reason": "設備の設定管理と障害時の復旧設計を考える材料。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/08/2000003809/",
+      "title": "AI悪用の攻撃でDoorDashから約2億7400万件のメールアドレス流出か　Have I Been Pwnedが報告",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-08",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003809/",
+      "category": "セキュリティ",
+      "tags": [
+        "AI",
+        "セキュリティ"
+      ],
+      "summary": "Have I Been PwnedがAI悪用による大規模なメールアドレス流出の可能性を報告。",
+      "reason": "AIを利用した攻撃への対策を検討する契機になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/08/2000003795/",
+      "title": "月間7万人利用の人気アプリなのに、毎月赤字――SNSバズで請求額100倍超、家系ラーメンアプリ開発者が直面した現実",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-08",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003795/",
+      "category": "開発",
+      "tags": [
+        "開発",
+        "クラウド"
+      ],
+      "summary": "個人開発アプリが利用急増に伴う費用増加で赤字に直面。",
+      "reason": "個人サービスの公開前に予算上限やアクセス急増対策を設計する参考になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/08/2000003685/",
+      "title": "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減　若手は約4割減　MITとMicrosoftが5414社を分析",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-08",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003685/",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "開発",
+        "組織設計"
+      ],
+      "summary": "Copilot導入企業の採用動向についてMITとMicrosoftの分析を紹介。",
+      "reason": "AI導入と技術者育成の関係を考える材料。因果関係は慎重に評価したい。"
+    }
+  ]
+}
