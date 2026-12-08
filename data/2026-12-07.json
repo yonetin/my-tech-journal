@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-07",
+  "articles": [
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/07/2000003755/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003755/",
+      "title": "GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-07",
+      "category": "暗号・PKI",
+      "tags": [
+        "耐量子暗号",
+        "Chrome",
+        "Firefox",
+        "認証局",
+        "MTC"
+      ],
+      "summary": "ChromeとFirefoxが耐量子暗号への移行を加速。Chromeは2027年3月15日以降、P-256を使う認証局の証明書を信頼しない方針。",
+      "reason": "ブラウザの証明書信頼方針に期限付きの変更があり、社内外のWebサービスで証明書チェーンへの影響を確認する材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
+      "title": "SaaS管理「applog」に不正アクセス 連携サービスのID・パスやAPIキーなど漏えい",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-07",
+      "category": "インシデント",
+      "tags": [
+        "SaaS管理",
+        "認証情報",
+        "APIキー",
+        "不正アクセス"
+      ],
+      "summary": "SaaS・IT資産管理サービスapplogへの不正アクセスで、連携先のIDやパスワード、APIキーが漏えい。サービスは提供を停止した。",
+      "reason": "管理サービスの侵害が連携先の認証情報にも及んだ事例で、キーの棚卸しや失効手順を見直す材料になる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/myan-claude-ent-localmcp-20261207/",
+      "url": "https://dev.classmethod.jp/articles/myan-claude-ent-localmcp-20261207/",
+      "title": "Claude Enterprise 組織設定「ローカル MCP サーバーを許可」をオフにしたときの挙動を確認してみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-07",
+      "category": "AIガバナンス",
+      "tags": [
+        "Claude Enterprise",
+        "MCP",
+        "組織設定",
+        "デスクトップ拡張"
+      ],
+      "summary": "Claude EnterpriseのローカルMCP許可設定を切り替え、開発者設定で追加したサーバーとデスクトップ拡張機能の挙動を検証。",
+      "reason": "企業のAIエージェント運用で、管理者が組織設定の適用範囲を導入経路ごとに確認できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/07/2000003751/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003751/",
+      "title": "SaaS統合管理「ジョーシス」に不正アクセス 利用企業のアクセスキー窃取のおそれ 発覚まで2日半",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-07",
+      "category": "インシデント",
+      "tags": [
+        "SaaS管理",
+        "アクセスキー",
+        "不正アクセス",
+        "検知"
+      ],
+      "summary": "SaaS統合管理サービスのジョーシスが不正アクセスを受け、利用企業のアクセスキーが窃取されたおそれがある。発覚まで約2日半。",
+      "reason": "複数のSaaSを束ねる管理基盤で、キー侵害の影響範囲と検知までの時間を考える事例になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/07/2000003750/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003750/",
+      "title": "「Yahoo!メール」件名など誤って外部送信 「Yahoo! JAPAN」含む9アプリ、電話番号含むトークンを最長7年にわたり送信",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-07",
+      "category": "データ保護",
+      "tags": [
+        "トークン",
+        "個人情報",
+        "外部送信",
+        "広告計測"
+      ],
+      "summary": "Yahoo!メールの件名などが外部に誤送信された。9アプリでは電話番号などを含むトークンが最長7年にわたり外部の広告計測サービスへ送られた。",
+      "reason": "外部の計測基盤へ送る項目や、トークンに含める個人情報を監査する際の参考になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/07/2000003752/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003752/",
+      "title": "ダイソー、26万件超の顧客情報漏えい 別注申込データ約6年分 システムの管理者権限を不正取得される",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-07",
+      "category": "認証・認可",
+      "tags": [
+        "管理者権限",
+        "個人情報",
+        "不正アクセス"
+      ],
+      "summary": "ダイソーのシステムで管理者権限が不正に取得され、別注申込データ約6年分にあたる26万6080件の顧客情報が漏えいした。",
+      "reason": "特権の管理と顧客データの保存期間が、侵害時の影響範囲にどう関わるかを考える材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/",
+      "title": "109シネマズ、パスワード含む会員情報約170万件漏えいか 8、9日も全劇場休館",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-07",
+      "category": "インシデント",
+      "tags": [
+        "パスワード",
+        "会員情報",
+        "情報漏えい",
+        "事業継続"
+      ],
+      "summary": "109シネマズでパスワードを含む会員情報約170万件が漏えいした可能性がある。暗号化やハッシュ化の有無は公表されていない。",
+      "reason": "大規模な会員情報漏えいの疑いと劇場休館を受け、認証情報の保護と事業継続を併せて検討する材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/07/2000003761/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003761/",
+      "title": "家事代行のベアーズ、基幹システムに不正アクセス 18万人超の個人情報漏えい 口座や鍵管理情報も",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-07",
+      "category": "インシデント",
+      "tags": [
+        "基幹システム",
+        "個人情報",
+        "鍵管理",
+        "ログイン情報"
+      ],
+      "summary": "ベアーズの基幹システムへの不正アクセスで、18万人超の個人情報が漏えい。口座情報や鍵管理情報、スタッフ用ログイン情報も含まれる。",
+      "reason": "基幹システムの侵害で、顧客情報に加えスタッフ認証や物理的な鍵の管理にも影響が及ぶ事例。"
+    },
+    {
+      "id": "https://jvn.jp/vu/JVNVU97751833/",
+      "url": "https://jvn.jp/vu/JVNVU97751833/",
+      "title": "複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-07",
+      "category": "脆弱性",
+      "tags": [
+        "プリンター",
+        "NULLポインタ参照",
+        "資産管理"
+      ],
+      "summary": "セイコーエプソン製の複数のインクジェットプリンターに、NULLポインタ参照の脆弱性が公表された。",
+      "reason": "オフィスのIT資産管理を担う読者が、管理下のプリンターに該当機種があるか確認するきっかけになる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+      "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-07",
+      "category": "AI活用",
+      "tags": [
+        "生成AI",
+        "生産性",
+        "労働者調査",
+        "効果測定"
+      ],
+      "summary": "韓国の労働者約1万6000人の調査をもとに、生成AIで業務時間が短縮されても生産性向上に結びつかない理由を分析した研究を紹介。",
+      "reason": "生成AI導入の効果を測る際に、削減した工数と、その時間がどんな成果につながったかを分けて評価する参考になる。"
+    }
+  ]
+}
