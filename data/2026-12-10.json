@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-10",
+  "articles": [
+    {
+      "id": "https://www.jpcert.or.jp/at/2026/at260037.html",
+      "url": "https://www.jpcert.or.jp/at/2026/at260037.html",
+      "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起 (公開)",
+      "source": "JPCERT/CC",
+      "published": "2026-12-09",
+      "category": "セキュリティ更新",
+      "tags": [
+        "Microsoft",
+        "Windows",
+        "パッチ管理"
+      ],
+      "summary": "JPCERT/CCが2026年12月のMicrosoftセキュリティ更新プログラムについて注意喚起した。",
+      "reason": "配布対象と適用状況を棚卸しし、通常配布と優先対応を切り分ける起点になる。"
+    },
+    {
+      "id": "https://www.jpcert.or.jp/wr/2026/wr261209.html",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html",
+      "title": "Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性",
+      "source": "JPCERT/CC",
+      "published": "2026-12-09",
+      "category": "脆弱性",
+      "tags": [
+        "TeamCity",
+        "認証",
+        "CI/CD"
+      ],
+      "summary": "JPCERT/CCの週報が、オンプレミス版JetBrains TeamCityの認証回避の脆弱性を取り上げた。",
+      "reason": "ビルド基盤はソースや配布用認証情報に触れる。対象バージョンと更新状況を確認したい。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/reinvent-2026-maruto-report-ind358-r1/",
+      "url": "https://dev.classmethod.jp/articles/reinvent-2026-maruto-report-ind358-r1/",
+      "title": "AIエージェントの権限・データ分離・監査をどう設計するかをテーマにした「Securing AI agents: Governance patterns for regulated workloads」というChalk Talkに参加してきました",
+      "source": "DevelopersIO",
+      "published": "2026-12-09",
+      "category": "AIセキュリティ",
+      "tags": [
+        "AIエージェント",
+        "アクセス制御",
+        "監査"
+      ],
+      "summary": "金融機関のAIエージェントを題材に、権限、データ分離、監査のガバナンス設計を紹介したセッションの報告。",
+      "reason": "本番導入レビューで、認証・認可だけでなくデータ境界と追跡可能性まで議論する材料になる。"
+    },
+    {
+      "id": "https://www.jpcert.or.jp/at/2026/at260038.html",
+      "url": "https://www.jpcert.or.jp/at/2026/at260038.html",
+      "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起 (公開)",
+      "source": "JPCERT/CC",
+      "published": "2026-12-09",
+      "category": "セキュリティ更新",
+      "tags": [
+        "Adobe",
+        "Acrobat",
+        "パッチ管理"
+      ],
+      "summary": "JPCERT/CCがAdobe AcrobatおよびReaderのセキュリティ情報APSB26-204について注意喚起した。",
+      "reason": "標準配布外の端末も含め、対象製品の有無と更新の適用状況を確認するきっかけになる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/myan-claude-ent-skills-rv-20261209/",
+      "url": "https://dev.classmethod.jp/articles/myan-claude-ent-skills-rv-20261209/",
+      "title": "Claude EnterpriseのSkillsの組織公開レビューの流れを試してみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-09",
+      "category": "AIガバナンス",
+      "tags": [
+        "Claude Enterprise",
+        "Skills",
+        "承認"
+      ],
+      "summary": "Claude EnterpriseでSkillsを組織公開する際の申請、レビュアーによる承認と差し戻しを検証した。",
+      "reason": "便利な指示や手順を全社に広げるとき、誰がレビューし、どこで公開判断するかの参考になる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/agentcore-memory-built-in-strategies-behavior/",
+      "url": "https://dev.classmethod.jp/articles/agentcore-memory-built-in-strategies-behavior/",
+      "title": "AgentCore Memory の組み込みストラテジーの基本的な挙動を確認する",
+      "source": "DevelopersIO",
+      "published": "2026-12-09",
+      "category": "AI設計",
+      "tags": [
+        "AIエージェント",
+        "長期記憶",
+        "Amazon Bedrock"
+      ],
+      "summary": "同じ会話を使い、AgentCore MemoryのSemantic、User Preference、Summaryが保存する情報を比較した。",
+      "reason": "長期記憶に事実、好み、要約を一律に保存せず、用途に応じて分ける判断材料になる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/myan-aws-natgw-mode-changes-20261130/",
+      "url": "https://dev.classmethod.jp/articles/myan-aws-natgw-mode-changes-20261130/",
+      "title": "Regional NAT Gateway をCloudFormationで自動モードから手動モードに切り替えてみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-09",
+      "category": "ネットワーク",
+      "tags": [
+        "AWS",
+        "NAT Gateway",
+        "CloudFormation"
+      ],
+      "summary": "Regional NAT Gatewayのモード変更を検証。変更セットが置換不要でも、実際に再作成される挙動を確認した。",
+      "reason": "変更セットの表示だけで無停止と判断せず、送信元IPと切り戻し手順を事前に確認したい。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/aws-backup-overlapping-daily-monthly-plans/",
+      "url": "https://dev.classmethod.jp/articles/aws-backup-overlapping-daily-monthly-plans/",
+      "title": "AWS Backupで日次と月次のバックアップが同じ時刻に重なったとき、別のプランと同じプランで動きを比べてみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-09",
+      "category": "バックアップ",
+      "tags": [
+        "AWS Backup",
+        "運用設計",
+        "バックアップ"
+      ],
+      "summary": "日次と月次のバックアップが同時刻に重なった場合を、同じプランと別プランで検証した。",
+      "reason": "保持期間の異なるジョブを組む際、運用仕様と実際の取得結果を照合する題材になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+      "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-09",
+      "category": "開発生産性",
+      "tags": [
+        "AIコーディング",
+        "評価指標",
+        "コスト"
+      ],
+      "summary": "JetBrainsの技術者404人を対象に、コーディングエージェントのトークン消費とコミット数の関係を調べた研究を紹介。",
+      "reason": "トークン消費は利用量や費用の把握に使えても、品質や生産性の評価にそのまま流用できない。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN47533099/",
+      "url": "https://jvn.jp/jp/JVN47533099/",
+      "title": "PowerCMSにおけるOSコマンドインジェクションの脆弱性",
+      "source": "JVN",
+      "published": "2026-12-09",
+      "category": "脆弱性",
+      "tags": [
+        "PowerCMS",
+        "JVN",
+        "パッチ管理"
+      ],
+      "summary": "JVNがアルファサードのPowerCMSに関するOSコマンドインジェクションの脆弱性を公表した。",
+      "reason": "公開CMSの運用担当は、対象バージョンを棚卸しし、ベンダーが案内する対応を優先できる。"
+    }
+  ]
+}
