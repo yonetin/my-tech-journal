@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-11",
+  "articles": [
+    {
+      "id": "https://dev.classmethod.jp/articles/reinvent-2026-report-sec414-maruto/",
+      "url": "https://dev.classmethod.jp/articles/reinvent-2026-report-sec414-maruto/",
+      "title": "処理ごとにAIエージェントの権限を絞る設計に関するChalk Talkに参加してきました",
+      "source": "DevelopersIO",
+      "published": "2026-12-10",
+      "category": "AIエージェント",
+      "tags": [
+        "認可",
+        "最小権限",
+        "AWS"
+      ],
+      "summary": "複数の処理を行うAIエージェントで、処理ごとに認証情報とアクセス権を絞る設計を紹介する。",
+      "reason": "利用者を識別した後、個々の処理にどこまで権限を委任するかを考える材料になる。"
+    },
+    {
+      "id": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (公開)",
+      "source": "JPCERT/CC",
+      "published": "2026-12-10",
+      "category": "脆弱性",
+      "tags": [
+        ".NET Framework",
+        "パッチ管理",
+        "JPCERT/CC"
+      ],
+      "summary": "JPCERT/CCが.NET Frameworkのリモートコード実行につながる脆弱性について注意喚起した。",
+      "reason": "OSの更新状況とは別に、.NET Frameworkに依存する業務アプリの稼働環境も確認したい。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/20261210-cc-updates-v2-1-341/",
+      "url": "https://dev.classmethod.jp/articles/20261210-cc-updates-v2-1-341/",
+      "title": "Claude Code v2.1.341 の主要アップデート - sandbox が保存済みログイン情報を既定で読まない変更と customHeadersHelper の追加",
+      "source": "DevelopersIO",
+      "published": "2026-12-10",
+      "category": "実行環境",
+      "tags": [
+        "Claude Code",
+        "サンドボックス",
+        "認証情報"
+      ],
+      "summary": "Claude Codeの更新で、サンドボックスは保存済みのAWSやSSHの認証情報を既定で読まなくなった。",
+      "reason": "開発者の既存資格情報を、エージェントから意図せず継承させないための設計例になる。"
+    },
+    {
+      "id": "https://jvn.jp/vu/JVNVU94419353/",
+      "url": "https://jvn.jp/vu/JVNVU94419353/",
+      "title": "Apache HTTP Server 2.4における複数の脆弱性（2026年12月09日）",
+      "source": "JVN",
+      "published": "2026-12-10",
+      "category": "脆弱性",
+      "tags": [
+        "Apache HTTP Server",
+        "パッチ管理"
+      ],
+      "summary": "JVNは複数の脆弱性に対応したApache HTTP Server 2.4.72の公開を案内した。",
+      "reason": "公開Webサーバーだけでなく、製品に同梱されたApacheも含めて利用箇所を確認したい。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/202612-eks-auto-mode-security-groups-for-pods/",
+      "url": "https://dev.classmethod.jp/articles/202612-eks-auto-mode-security-groups-for-pods/",
+      "title": "[アップデート] Amazon EKS Auto ModeでPodごとにセキュリティグループを割り当てられるようになりました",
+      "source": "DevelopersIO",
+      "published": "2026-12-10",
+      "category": "ネットワーク",
+      "tags": [
+        "Amazon EKS",
+        "Kubernetes",
+        "アクセス制御"
+      ],
+      "summary": "EKS Auto ModeでPod単位にセキュリティグループを割り当て、RDSへの接続を一部のPodに限定した。",
+      "reason": "同じノードを使うワークロードでも、データベースへの到達性を分ける設計例になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/10/2000003926/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003926/",
+      "title": "学研の共通IDに不正アクセス 未成年含む最大262万件の個人情報漏えい",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-10",
+      "category": "インシデント",
+      "tags": [
+        "共通ID",
+        "個人情報",
+        "認証基盤"
+      ],
+      "summary": "学研の共通IDに関わるポータルへの不正アクセスで、利用者の個人情報が漏えいしたと報じられた。",
+      "reason": "ID統合の設計では、ログインだけでなく、ポータルから参照できる個人情報の範囲も点検したい。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/e2e-npm-ai-agent-testing/",
+      "url": "https://dev.classmethod.jp/articles/e2e-npm-ai-agent-testing/",
+      "title": "AI エージェントが自律的に E2E テストを実行する npm パッケージ「e2e」を試してみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-11",
+      "category": "テスト",
+      "tags": [
+        "AIエージェント",
+        "E2Eテスト",
+        "品質評価"
+      ],
+      "summary": "自然言語で記述したE2EテストをAIエージェントが実行・評価するnpmパッケージを試した。",
+      "reason": "画面変更への追随と、同じ不具合を毎回検出できるかを分けて比較する題材になる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/myan-aws-ct-macie-detective-20261210/",
+      "url": "https://dev.classmethod.jp/articles/myan-aws-ct-macie-detective-20261210/",
+      "title": "AWS Control Tower のリージョン拒否で絞ったリージョンに、Amazon Macie と Amazon Detective を組織全体で有効化してみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-10",
+      "category": "クラウド統制",
+      "tags": [
+        "AWS Control Tower",
+        "委任管理",
+        "マルチアカウント"
+      ],
+      "summary": "利用リージョンを制限したAWS環境で、委任管理者がMacieとDetectiveを組織全体に設定する手順を紹介する。",
+      "reason": "リージョン制御と監視サービスの展開範囲を別々に点検する際の実装例になる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/recent-cryptography-news-2026-12/",
+      "url": "https://dev.classmethod.jp/articles/recent-cryptography-news-2026-12/",
+      "title": "最近の暗号技術系ニュースを整理する",
+      "source": "DevelopersIO",
+      "published": "2026-12-10",
+      "category": "暗号",
+      "tags": [
+        "暗号技術",
+        "PQC",
+        "情報評価"
+      ],
+      "summary": "既存暗号の弱点を見つけたという発表をめぐり、公表済みの情報と報道・推測を分けて整理する。",
+      "reason": "対象方式が明らかになる前に、推測を理由に移行計画を変えないための判断材料になる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/reinvent-2026-report-ind348-maruto/",
+      "url": "https://dev.classmethod.jp/articles/reinvent-2026-report-ind348-maruto/",
+      "title": "AWSサービスの利用審査を組み合わせ可能なAIプラグインで効率化するChalk Talkに参加してきました",
+      "source": "DevelopersIO",
+      "published": "2026-12-10",
+      "category": "セキュリティ審査",
+      "tags": [
+        "AIエージェント",
+        "審査",
+        "ガバナンス"
+      ],
+      "summary": "クラウドサービスの利用審査で、統制との対応付けなど反復作業をAIのスキルに分ける手法を紹介する。",
+      "reason": "根拠集めを自動化する範囲と、人間に残す承認判断の境界を考える材料になる。"
+    }
+  ]
+}
