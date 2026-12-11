@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-12",
+  "articles": [
+    {
+      "id": "https://dev.classmethod.jp/articles/private-ca-service-affiliated-mode-iam-for-agents/",
+      "url": "https://dev.classmethod.jp/articles/private-ca-service-affiliated-mode-iam-for-agents/",
+      "title": "AI エージェントに証明書を配る仕組みを公開鍵基盤の基礎から理解する: AWS Private CA のサービス関連モード #AWSreInvent",
+      "source": "DevelopersIO",
+      "published": "2026-12-11",
+      "category": "認証基盤",
+      "tags": [
+        "AIエージェント",
+        "AWS Private CA",
+        "STS",
+        "PKI"
+      ],
+      "summary": "AIエージェント向けのID付き証明書を、AWS Private CAの新モードでSTS経由に限って発行する仕組みを解説する。",
+      "reason": "エージェントの識別と証明書の発行経路をどう設計するか、公開鍵基盤の信頼モデルから判断できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/",
+      "title": "GMO系「あんしんWPサーバー」不正アクセス、顧客のデータベースなど漏えい 管理者権限奪われる",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-11",
+      "category": "侵害事例",
+      "tags": [
+        "Webホスティング",
+        "管理者権限",
+        "情報漏えい"
+      ],
+      "summary": "一部顧客のWebサイトに不正なプログラムが設置され、サーバーの管理者権限が奪われ、顧客情報を含むデータが流出した。",
+      "reason": "顧客サイトでの侵害がサーバー管理者権限に及んだ事例で、ホスティング基盤の権限分離と侵害時の影響範囲を見直す材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/11/2000003942/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003942/",
+      "title": "「食べログ」開発環境に不正アクセス 氏名など8.5万件流出の恐れ 開発パートナー向けゲートウェイから侵入",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-11",
+      "category": "侵害事例",
+      "tags": [
+        "開発環境",
+        "アクセス制御",
+        "委託先管理"
+      ],
+      "summary": "食べログの開発環境に不正アクセスがあり、外部開発パートナー向けゲートウェイのIPアドレス制限が回避された。",
+      "reason": "委託先に開発環境を公開する際、IPアドレス制限に依存する設計や接続経路を点検する材料になる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/20261211-cc-updates-v2-1-345/",
+      "url": "https://dev.classmethod.jp/articles/20261211-cc-updates-v2-1-345/",
+      "title": "Claude Code v2.1.345 の主要アップデート - Claude Duet と Claude Code の連携",
+      "source": "DevelopersIO",
+      "published": "2026-12-11",
+      "category": "AIエージェント",
+      "tags": [
+        "Claude Code",
+        "Claude Duet",
+        "承認制御"
+      ],
+      "summary": "Claude DuetからClaude Codeを起動してメッセージを送る操作を検証し、auto modeの承認見直しや破壊的変更も整理する。",
+      "reason": "セッション連携の操作に加え、承認フローへの影響と更新前の確認事項を把握できる。"
+    },
+    {
+      "id": "https://jvn.jp/vu/JVNVU95465400/",
+      "url": "https://jvn.jp/vu/JVNVU95465400/",
+      "title": "東芝テック製複合機における安全ではない初期設定の問題",
+      "source": "JVN",
+      "published": "2026-12-11",
+      "category": "セキュリティ",
+      "tags": [
+        "複合機",
+        "初期設定",
+        "機器管理"
+      ],
+      "summary": "東芝テック製の複数の複合機で、安全ではない初期設定の問題が公表された。",
+      "reason": "企業内で利用する複合機の設定を棚卸しし、導入時の設定基準を点検するきっかけになる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/202612-vpc-flow-logs-eks-metadata/",
+      "url": "https://dev.classmethod.jp/articles/202612-vpc-flow-logs-eks-metadata/",
+      "title": "[アップデート] VPCフローログにEKSのPod名とラベルを記録できるようになりました",
+      "source": "DevelopersIO",
+      "published": "2026-12-11",
+      "category": "ネットワーク",
+      "tags": [
+        "Amazon EKS",
+        "VPCフローログ",
+        "SNAT",
+        "監視"
+      ],
+      "summary": "VPCフローログにEKSのPod名とラベルを記録できる。Auto ModeでVPC外向け通信にPod名を残すにはSNATの無効化が必要と検証した。",
+      "reason": "通信元をPod単位で追跡する際の条件が具体的で、監視設計やインシデント調査に役立つ。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/11/2000003944/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003944/",
+      "title": "サッカー協会アプリ、約250万件に漏えいのおそれ 退会者の顔写真も──JFA「保持期間は定めておらず」",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-11",
+      "category": "情報漏えい",
+      "tags": [
+        "個人情報",
+        "データ保持",
+        "退会者データ"
+      ],
+      "summary": "JFA公式アプリへの不正アクセスで約250万件に漏えいのおそれがある。退会者の顔写真などは保持期間を定めずに保存していた。",
+      "reason": "退会後も残る個人情報が漏えいの影響範囲に入り得る事例で、保持期間や削除手順を見直す材料になる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/reinvent-2026-report-sec435-maruto/",
+      "url": "https://dev.classmethod.jp/articles/reinvent-2026-report-sec435-maruto/",
+      "title": "AIを狙う攻撃の実態とAPIの可視化・AWS WAFによる守り方をテーマにしたChalk Talkに参加しました",
+      "source": "DevelopersIO",
+      "published": "2026-12-11",
+      "category": "AIセキュリティ",
+      "tags": [
+        "AIセキュリティ",
+        "API監視",
+        "AWS WAF"
+      ],
+      "summary": "AIを狙う攻撃事例と、APIの可視化やAWS WAFを活用した防御を扱うセッションの報告。",
+      "reason": "AI機能を提供するAPIで、どの通信を可視化し、どこに防御策を置くかを考える材料になる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/claude-primary-owner-transfer-joined-too-recently/",
+      "url": "https://dev.classmethod.jp/articles/claude-primary-owner-transfer-joined-too-recently/",
+      "title": "ClaudeのPrimary Ownerは作ったばかりのユーザーには移譲できなかった",
+      "source": "DevelopersIO",
+      "published": "2026-12-11",
+      "category": "権限管理",
+      "tags": [
+        "Claude Team",
+        "管理者権限",
+        "権限移譲"
+      ],
+      "summary": "Claude Teamで、追加直後のメンバーへのPrimary Owner移譲がエラーになった事例と操作手順を紹介する。",
+      "reason": "管理責任者の交代を計画するとき、後任のメンバー追加と権限移譲の日程を組む際の参考になる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/tsnote-aws-iam-cloudtrail-console-login-hidden-username/",
+      "url": "https://dev.classmethod.jp/articles/tsnote-aws-iam-cloudtrail-console-login-hidden-username/",
+      "title": "CloudTrail の ConsoleLogin イベントで `HIDDEN_DUE_TO_SECURITY_REASONS` は何を示すか教えてください。",
+      "source": "DevelopersIO",
+      "published": "2026-12-11",
+      "category": "監査ログ",
+      "tags": [
+        "AWS CloudTrail",
+        "ConsoleLogin",
+        "認証監査"
+      ],
+      "summary": "CloudTrailのConsoleLoginイベントでユーザー名が伏せられる理由と、その際の対応方法を解説する。",
+      "reason": "認証ログの調査でユーザー名を確認できない場合に、記録の意味と対応を把握できる。"
+    }
+  ]
+}
