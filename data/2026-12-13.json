@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-13",
+  "articles": [
+    {
+      "id": "https://dev.classmethod.jp/articles/cloudflare-access-public-path-overrides/",
+      "url": "https://dev.classmethod.jp/articles/cloudflare-access-public-path-overrides/",
+      "title": "Cloudflare Accessで利用者を制限したアプリの/healthだけを公開する：public path overrideの一致範囲を確かめた",
+      "source": "DevelopersIO",
+      "published": "2026-12-12",
+      "category": "アクセス制御",
+      "tags": [
+        "Cloudflare Access",
+        "認証例外",
+        "パス照合"
+      ],
+      "summary": "Cloudflare Accessで/healthを認証不要にし、公開パスの一致範囲と、より狭いパスに設定した別アプリとの優先関係を検証した。",
+      "reason": "監視用のパスを開ける際、ワイルドカード、大文字小文字、エンコードによって意図しない範囲まで公開されないかを点検できる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/20261212-cc-updates-v2-1-346/",
+      "url": "https://dev.classmethod.jp/articles/20261212-cc-updates-v2-1-346/",
+      "title": "Claude Code v2.1.346 の主要アップデート - OpenTelemetry スパンの拡充とサンドボックスの挙動変更",
+      "source": "DevelopersIO",
+      "published": "2026-12-12",
+      "category": "AI運用",
+      "tags": [
+        "Claude Code",
+        "OpenTelemetry",
+        "サンドボックス"
+      ],
+      "summary": "Claude Code v2.1.346でシステムプロンプトをスパンに記録する設定を検証し、macOSサンドボックスの新設定と終了ステータスの変更も整理した。",
+      "reason": "システムプロンプトを監視基盤に送るかを判断でき、更新に伴うサンドボックス設定と自動実行時の終了判定も見直せる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/aws-msad-management-console-access-multiple-roles/",
+      "url": "https://dev.classmethod.jp/articles/aws-msad-management-console-access-multiple-roles/",
+      "title": "AWS Managed Microsoft AD のコンソールアクセスの委任で、1 つのユーザーに複数のロールを付与したときの挙動を調べてみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-12",
+      "category": "認証・認可",
+      "tags": [
+        "AWS Managed Microsoft AD",
+        "IAM",
+        "権限委任"
+      ],
+      "summary": "AWS Managed Microsoft ADで複数のIAMロールを割り当て、サインイン時のロール選択と権限、グループ経由での割り当てを検証した。",
+      "reason": "複数の職務を兼ねる利用者にコンソールアクセスを委任するとき、選択したロールでどの権限が有効になるかを確認できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-12",
+      "category": "AIモデル",
+      "tags": [
+        "GPT-6.3 Astra",
+        "マルチモーダル",
+        "AIエージェント"
+      ],
+      "summary": "OpenAIは動画・音声を直接理解し、1日以上自律稼働できるGPT-6.3 Astraを発表。標準速度ではChatGPTの同料金枠で前世代の約3倍使える。",
+      "reason": "動画や音声を入力する業務と長時間稼働するエージェントの双方で、モデル選定に関わる機能と利用枠の変更を把握できる。"
+    }
+  ]
+}
