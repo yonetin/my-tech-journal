@@ -83,11 +83,6 @@ a:focus-visible {
   font-weight: 700;
   letter-spacing: .2em;
 }
-.demo {
-  color: var(--muted);
-  font-size: 10px;
-  letter-spacing: .1em;
-}
 .masthead h1 {
   padding: 9px 0 11px;
   border-bottom: 4px double var(--ink);
@@ -422,20 +417,50 @@ summary{cursor:pointer;color:var(--accent)}
 #content>.meta{margin-bottom:10px}
 #content>.compact{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0}
 #notice:not(:empty){padding:8px 0;color:var(--accent)}
-</style>
-</head>
-<body>
+
+.masthead{padding-top:5px}
+.edition{position:sticky;top:0;z-index:2;background:var(--paper);gap:5px;letter-spacing:0;padding:6px 0}
+.edition-picker{position:relative;display:inline-flex;min-width:0}.edition-picker:focus-within{outline:2px solid var(--accent);outline-offset:2px}.edition-picker select{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px}
+#current{font:700 clamp(15px,4.4vw,21px)/1.4 var(--serif);font-variant-numeric:tabular-nums}
+.edition button,#close{font-size:13px;font-weight:bold;min-height:44px;padding:0 10px}
+#latest{color:var(--accent);margin-left:auto}
+#latest:disabled{cursor:default;color:var(--muted)}
+#open{background:var(--ink);color:var(--paper)}
+#days{display:grid;grid-template-columns:repeat(5,1fr);margin:11px 0 0;border:1px solid var(--rule)}
+#days button{display:grid;place-items:center;padding:5px 0;line-height:1.4;min-height:52px;font-size:16px;font-weight:bold;font-variant-numeric:tabular-nums}
+#days button+button{border-left:1px solid var(--rule)}
+#days small{font-size:10px;font-weight:500}
+[aria-current="date"]{color:var(--paper);background:var(--ink)}
+#filters{border-bottom:1px solid var(--rule)}
+#filters>summary{display:flex;justify-content:space-between;align-items:center;min-height:44px;font-size:13px;list-style:none}
+#filters>summary::-webkit-details-marker{display:none}
+#filters>summary::after{content:"検索・タグ・全記事  ＋"}
+#filters[open]>summary::after{content:"閉じる  −"}
+#filters #mode{color:var(--ink);font-weight:700}
+#total{margin-left:9px}
+dialog{color:inherit;background:var(--paper);width:min(100%,560px);margin:auto auto 0;max-width:100%;border:none;padding:0 20px max(16px,env(safe-area-inset-bottom));max-height:85dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#132b4280}
+.dialogHead{display:flex;position:sticky;top:0;align-items:center;justify-content:space-between;background:var(--paper);padding:9px 0;border-bottom:3px double var(--ink)}
+.dialogHead h2{font:700 21px var(--serif)}
+#close{color:var(--accent)}
+#issues button{width:100%;text-align:left;display:grid;grid-template-columns:84px 1fr;align-items:center;gap:8px;border-bottom:1px solid var(--rule);padding:12px 7px;font-size:13px;line-height:1.45}
+#issues strong{font-size:15px}
+#issues small{display:block;font-size:11px;font-weight:normal}
+#issues span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media(max-width:350px){.edition button{padding:0 6px;font-size:12px}#current{font-size:14px}}
+</style></head><body>
 <div class="paper">
-<header class="masthead">
-  <div class="edition"><div class="edition-date"><select id="date" aria-label="日付"></select><span class="edition-name" id="mode">朝刊</span></div><span class="count" id="total"></span></div>
-  <h1 lang="en">My Tech Journal</h1>
-</header>
+<header class="masthead"><h1 lang="en">My Tech Journal</h1></header>
+<div class="edition"><span class="edition-picker"><time id="current" aria-live="polite"></time><select id="date" aria-label="発行日を選択" disabled></select></span><button id="latest" disabled>最新号</button><button id="open" aria-haspopup="dialog" disabled>過去の号 ▾</button></div>
+<div id="days" role="group" aria-label="発行日を選択"></div>
+<dialog id="panel" aria-labelledby="dialogTitle"><div class="dialogHead"><h2 id="dialogTitle">朝刊アーカイブ</h2><button id="close">閉じる ×</button></div><div id="issues"></div></dialog>
 <main>
-<nav id="nav" aria-label="表示モード"><button data-view="daily">今日の新聞</button><button data-view="weekly">週間タグ</button><button data-view="archive">アーカイブ</button></nav>
 <div id="notice" class="muted" role="status"></div>
+<details id="filters"><summary><span><span id="mode">朝刊</span><span class="count" id="total"></span></span></summary>
+<nav id="nav" aria-label="表示モード"><button data-view="daily">選択した号</button><button data-view="weekly">週間タグ</button><button data-view="archive">全記事</button></nav>
 <input id="search" type="search" placeholder="記事・推薦理由を検索" aria-label="記事検索">
 <div id="tags" class="tags" aria-label="タグで絞り込み"></div>
-<section id="content"></section>
+</details><section id="content"></section>
 </main>
 <footer class="footer">
     <span class="footer-brand" lang="en">My Tech Journal</span>
@@ -445,7 +470,7 @@ summary{cursor:pointer;color:var(--accent)}
 
 <script>
 
-let editions=[],view='daily',tag='',selected='';const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const safe=u=>{try{let x=new URL(u);return x.protocol==='https:'?esc(x.href):''}catch{return ''}};const day=(d,n)=>{let x=new Date(d+'T00:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
+let editions=[],partialData=false,view='daily',tag='',selected='';const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const safe=u=>{try{let x=new URL(u);return x.protocol==='https:'?esc(x.href):''}catch{return ''}};const day=(d,n)=>{let x=new Date(d+'T00:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
 function article(a,hero=false,i=0){
   const u=safe(a.url), source=esc(a.source), date=esc(a.published||'日付未確認');
   const link=u?'href="'+u+'" target="_blank" rel="noopener noreferrer"':'';
@@ -456,7 +481,7 @@ function article(a,hero=false,i=0){
   const reason='<p class="reason">'+esc(a.reason)+'</p>';
   const original=u?'<a class="readlink'+(hero?' original':'')+'" '+link+'><span>'+source+' で元記事を読む</span> <span class="arrow" aria-hidden="true">↗</span></a>':'<small>元記事URL未確認</small>';
   const info='<div class="article-tags">'+esc(a.category)+'　'+tags+'</div>';
-  const warning=a.provisional?'<small>試験配信・元記事未検証</small>':'';
+  const warning=a.provisional?'<small>元記事未検証</small>':'';
   if(hero)return '<article class="lead hero"><div class="lead-meta"><span class="lead-label">一面</span>'+meta+'</div>'+heading+summary+'<div class="reading-note"><b>読むと分かること</b>'+reason+'</div>'+original+warning+'</article>';
   return '<article class="brief article"><span class="number" aria-hidden="true">'+String(i+1).padStart(2,'0')+'</span>'+meta+heading+reason+'<details><summary>概要・タグ</summary>'+summary+info+original+'</details>'+warning+'</article>';
 }
@@ -471,6 +496,66 @@ if(view==='daily'){
   if(lead&&items.length>1)html+='<div class="section-heading"><h2>あわせて読む</h2><span class="count">'+(items.length-1)+'件</span></div>';
   html+=items.slice(lead?1:0).map((a,i)=>article(a,false,i)).join('');
 }
-else{let groups=view==='weekly'&&!tag?tags:[...new Set(items.map(a=>a.edition))];for(let g of groups){let rows=items.filter(a=>view==='weekly'&&!tag?(a.tags||[]).includes(g):a.edition===g);if(rows.length)html+=`<section class="weekgroup"><h3>${esc(g)} <small>${rows.length}件</small></h3>${rows.map((a,i)=>article(a,false,i)).join('')}</section>`}}$('content').innerHTML=html+(items.length?'':'<p>該当する記事はありません。</p>');$('notice').textContent=editions.some(e=>e.provisional)?'試験配信：RSS全件比較は未実施。':''}document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{view=b.dataset.view;tag='';render()});$('search').oninput=render;$('date').onchange=()=>{selected=$('date').value;render()};async function init(){try{let r=await fetch('data/index.json',{cache:'no-cache'});if(!r.ok)throw Error('index');let files=await r.json();let results=await Promise.allSettled(files.map(async f=>{if(!/^\d{4}-\d{2}-\d{2}\.json$/.test(f))throw Error('filename');let r=await fetch('data/'+f,{cache:'no-cache'});if(!r.ok)throw Error(f);return r.json()}));editions=results.filter(x=>x.status==='fulfilled').map(x=>x.value).sort((a,b)=>b.date.localeCompare(a.date));if(!editions.length)throw Error('no editions');selected=editions[0].date;$('date').replaceChildren(...editions.map(e=>new Option(e.date.replace(/^(\d+)-(\d+)-(\d+)$/,'$1年$2月$3日'),e.date)));render();if(results.some(x=>x.status==='rejected'))$('notice').textContent+=' 一部の日付の読み込みに失敗しました。'}catch(e){$('notice').textContent='データを読み込めません。公開サイトを開くか、ローカルでは HTTP サーバー経由で開いてください。'}}init();
-</script>
-</body></html>
+else{let groups=view==='weekly'&&!tag?tags:[...new Set(items.map(a=>a.edition))];for(let g of groups){let rows=items.filter(a=>view==='weekly'&&!tag?(a.tags||[]).includes(g):a.edition===g);if(rows.length)html+=`<section class="weekgroup"><h3>${esc(g)} <small>${rows.length}件</small></h3>${rows.map((a,i)=>article(a,false,i)).join('')}</section>`}}$('content').innerHTML=html+(items.length?'':'<p>該当する記事はありません。</p>');$('notice').textContent=[ed.provisional?'この号はRSS全件比較を行っていません。':'',partialData?'一部の号を読み込めませんでした。':''].filter(Boolean).join(' ');paint()}document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{view=b.dataset.view;tag='';render()});$('search').oninput=render;
+const dt = d=>new Date(d+'T00:00:00Z');
+const fmt = (d,opts)=>dt(d).toLocaleDateString('ja-JP',{timeZone:'UTC',...opts});
+function choose(d){
+ if($('panel').open)$('panel').close();
+ selected=d;view='daily';tag='';$('search').value='';$('filters').open=false;
+ render();paint();scrollTo(0,0);
+}
+function paint(){
+ const idx=editions.findIndex(e=>e.date===selected);
+ $('current').dateTime=selected;
+ $('current').textContent=fmt(selected,{year:'numeric',month:'long',day:'numeric',weekday:'short'});
+ $('latest').disabled=idx===0&&view==='daily'&&!tag&&!$('search').value;
+ const offset=Math.max(0,Math.min(idx-2,editions.length-5));
+ $('days').replaceChildren(...editions.slice(offset,offset+5).reverse().map(e=>{
+  const b=document.createElement('button');
+  b.textContent=fmt(e.date,{month:'numeric',day:'numeric'});
+  const small=document.createElement('small');
+  small.textContent=fmt(e.date,{weekday:'short'})+(e===editions[0]?'・最新':'');
+  b.append(small);b.onclick=()=>choose(e.date);
+  if(e.date===selected)b.setAttribute('aria-current','date');
+  return b
+ }));
+ $('issues').replaceChildren(...editions.map((e,i)=>{
+  const b=document.createElement('button');
+  const name=document.createElement('strong'),count=document.createElement('small'),preview=document.createElement('span');
+  name.textContent=fmt(e.date,{month:'numeric',day:'numeric',weekday:'short'});
+  count.textContent=e.articles.length+'記事'+(!i?'・最新':'')+(e.date===selected?'・選択中':'');
+  preview.textContent=e.articles[0]?.title||'記事なし';
+  name.append(count);b.append(name,preview);
+  b.onclick=()=>choose(e.date);
+  if(e.date===selected)b.setAttribute('aria-current','date');
+  return b
+ }));
+}
+$('open').onclick=()=>{$('panel').showModal();$('panel').scrollTop=0};
+$('close').onclick=()=>$('panel').close();
+$('latest').onclick=()=>choose(editions[0].date);
+$('date').onchange=()=>choose($('date').value);
+async function init(){
+ try{
+  const index=await fetch('data/index.json',{cache:'no-cache'});
+  if(!index.ok)throw Error('index');
+  const files=await index.json();
+  if(!Array.isArray(files))throw Error('index format');
+  const results=await Promise.allSettled(files.map(async f=>{
+   if(typeof f!=='string'||!/^\d{4}-\d{2}-\d{2}\.json$/.test(f))throw Error('filename');
+   const res=await fetch('data/'+f,{cache:'no-cache'});
+   if(!res.ok)throw Error(f);
+   const e=await res.json();
+   if(!e||e.date!==f.slice(0,-5)||!Array.isArray(e.articles))throw Error('issue format');
+   return e;
+  }));
+  editions=results.filter(r=>r.status==='fulfilled').map(r=>r.value).sort((a,b)=>b.date.localeCompare(a.date));
+  if(!editions.length)throw Error('no editions');
+  partialData=results.some(r=>r.status==='rejected');
+  $('date').replaceChildren(...editions.map(e=>new Option(fmt(e.date,{year:'numeric',month:'long',day:'numeric'}),e.date)));
+  $('date').disabled=false;$('open').disabled=false;
+  choose(editions[0].date);
+ }catch(e){$('notice').textContent='データを読み込めません。公開サイトまたはローカルHTTPサーバー経由で開いてください。'}
+}
+init();
+</script></body></html>
