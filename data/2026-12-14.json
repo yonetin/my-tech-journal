@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-14",
+  "articles": [
+    {
+      "id": "https://dev.classmethod.jp/articles/terraform-hcsec-2026-64-lock-file-version-pinning/",
+      "url": "https://dev.classmethod.jp/articles/terraform-hcsec-2026-64-lock-file-version-pinning/",
+      "title": "HashiCorpのセキュリティインシデント（HCSEC-2026-64）を受けて、OSS版Terraformでやっておくこと",
+      "source": "DevelopersIO",
+      "published": "2026-12-14",
+      "category": "供給網セキュリティ",
+      "tags": [
+        "Terraform",
+        "CI",
+        "依存関係管理",
+        "HCSEC-2026-64"
+      ],
+      "summary": "HashiCorpのセキュリティインシデントを受け、OSS版Terraformで依存関係を固定し、自動更新を避ける手順を解説。",
+      "reason": "ロックファイルをリポジトリに登録し、CIの初期化で読み取り専用にすれば、依存関係の意図しない更新を防げる。"
+    },
+    {
+      "id": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
+      "url": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
+      "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
+      "source": "Publickey",
+      "published": "2026-12-14",
+      "category": "監視運用",
+      "tags": [
+        "Grafana",
+        "可観測性",
+        "ローカルAI",
+        "障害対応"
+      ],
+      "summary": "Grafana Labsが、ローカルでのインシデント調査支援を想定した可観測性特化のオープンウェイトAIモデルを公開。",
+      "reason": "監視データを扱うインシデント調査に、ローカル推論を組み込めるか検討する材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-13",
+      "category": "AI安全性",
+      "tags": [
+        "Anthropic",
+        "AI研究自動化",
+        "リスク評価",
+        "再帰的自己改善"
+      ],
+      "summary": "AnthropicはAI研究自動化のリスク評価を「低」から「不確実」に引き上げ、次期最先端モデルの事前学習を延期した。",
+      "reason": "研究の自動化に伴うリスク評価の見直しが、モデルの事前学習計画に反映された事例として読める。"
+    },
+    {
+      "id": "https://blog.flatt.tech/entry/pyxcp_compromise",
+      "url": "https://blog.flatt.tech/entry/pyxcp_compromise",
+      "title": "pyxcp ソフトウェアサプライチェーン攻撃の概要と対応指針",
+      "source": "GMO Flatt Security Blog",
+      "published": "2026-12-10",
+      "category": "供給網セキュリティ",
+      "tags": [
+        "pyxcp",
+        "Python",
+        "CI/CD",
+        "認証情報"
+      ],
+      "summary": "自動車の組み込み機器と通信するPythonライブラリpyxcpに、クラウドやCI/CDの認証情報を窃取する悪性コードが混入した。",
+      "reason": "依存パッケージの利用状況と、実行環境から参照できたクラウドやCI/CDの認証情報を併せて調べる必要性が分かる。"
+    },
+    {
+      "id": "https://www.jpcert.or.jp/at/2026/at260036.html",
+      "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (更新)",
+      "source": "JPCERT/CC",
+      "published": "2026-12-10",
+      "category": "脆弱性",
+      "tags": [
+        "Movable Type",
+        "CVE-2026-125615",
+        "OSコマンドインジェクション"
+      ],
+      "summary": "Movable TypeのOSコマンドインジェクション脆弱性に関する注意喚起が更新された。",
+      "reason": "Movable Typeの運用担当者が、更新された注意喚起を基に自社環境への影響と対応を確認できる。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN08613919/",
+      "url": "https://jvn.jp/jp/JVN08613919/",
+      "title": "GROWIにおける権限チェックの欠如の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-11",
+      "category": "認可",
+      "tags": [
+        "GROWI",
+        "アクセス制御",
+        "権限チェック"
+      ],
+      "summary": "GROWIで、権限チェックの欠如による脆弱性が公表された。",
+      "reason": "社内WikiにGROWIを採用している組織が、利用環境への影響とアクセス制御を確認するきっかけになる。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN20337390/",
+      "url": "https://jvn.jp/jp/JVN20337390/",
+      "title": "Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性",
+      "source": "JVN",
+      "published": "2026-12-10",
+      "category": "DNS基盤",
+      "tags": [
+        "Unbound",
+        "DNS",
+        "DoS"
+      ],
+      "summary": "Unboundで、サービス運用妨害につながる脆弱性が公表された。",
+      "reason": "DNSリゾルバーの可用性に関わるため、Unboundを使う環境で影響確認を優先する判断材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/11/2000003941/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003941/",
+      "title": "楽天証券も「KARTE」経由で漏えい 顧客情報最大156万8000件",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-11",
+      "category": "情報漏えい",
+      "tags": [
+        "楽天証券",
+        "KARTE",
+        "外部サービス",
+        "顧客情報"
+      ],
+      "summary": "楽天証券の顧客情報が、外部サービスのKARTE経由で最大156万8000件漏えいした。",
+      "reason": "外部サービスに渡している顧客情報の種類と件数を棚卸しし、漏えい時の影響範囲を見積もる材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/",
+      "title": "“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-11",
+      "category": "情報漏えい",
+      "tags": [
+        "楽天証券",
+        "テスト環境",
+        "本番データ",
+        "顧客情報"
+      ],
+      "summary": "楽天証券は、テスト環境への不正アクセスで顧客情報が漏えいした問題について、初報から3週間超で初の会見を開いた。",
+      "reason": "テスト環境に本番データを持ち込む要件と、その場合に必要なアクセス制御を見直す材料になる。"
+    },
+    {
+      "id": "https://jvn.jp/vu/JVNVU94173034/",
+      "url": "https://jvn.jp/vu/JVNVU94173034/",
+      "title": "orjsonにおける複数のヒープベースバッファオーバーフローの脆弱性",
+      "source": "JVN",
+      "published": "2026-12-09",
+      "category": "脆弱性",
+      "tags": [
+        "orjson",
+        "Python",
+        "バッファオーバーフロー",
+        "依存関係管理"
+      ],
+      "summary": "orjsonの複数のヒープベースのバッファオーバーフロー脆弱性について、アドバイザリが公表された。",
+      "reason": "Pythonサービスの依存関係にorjsonが含まれているかを調べ、該当する環境の影響を確認するきっかけになる。"
+    }
+  ]
+}
