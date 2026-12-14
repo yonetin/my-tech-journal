@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-15",
+  "articles": [
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/14/2000003987/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003987/",
+      "title": "セコム系サーバ証明書が19日に一斉失効、緊急対応が必要に 大学や公的機関に広く影響 NII・JPRS発行分も",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-14",
+      "category": "証明書管理",
+      "tags": [
+        "TLS",
+        "証明書失効",
+        "PKI"
+      ],
+      "summary": "セコム系のサーバー証明書が19日に一斉失効する。NII・JPRS発行分も対象で、告知から失効まで5営業日。",
+      "reason": "対応期限が迫っており、対象証明書の洗い出しと再発行・差し替えを急ぐ必要がある。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/14/2000003993/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003993/",
+      "title": "ソースネクストの会員情報API、認証なしで3年間外部アクセス可能だった 「パスワード平文流出」の原因公表",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-14",
+      "category": "APIセキュリティ",
+      "tags": [
+        "認証",
+        "内部API",
+        "情報漏えい"
+      ],
+      "summary": "ソースネクストの社内向け会員情報APIが約3年間、認証なしで外部から利用でき、約2252万件の情報が取得された。",
+      "reason": "社内向けAPIでも、外部から到達できないか、認証なしで機密データを取得できないかを個別に点検する根拠になる。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN73724633/",
+      "url": "https://jvn.jp/jp/JVN73724633/",
+      "title": "サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-14",
+      "category": "脆弱性",
+      "tags": [
+        "認証",
+        "リモートアクセス",
+        "サイボウズ"
+      ],
+      "summary": "サイボウズ リモートサービスで、重要な機能に対する認証が欠けている脆弱性が公表された。",
+      "reason": "リモートアクセス基盤の認証に関わるため、導入の有無と影響範囲を優先して確認する価値がある。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/agentcore-gateway-as-mcp-gateway-with-user-permissions/",
+      "url": "https://dev.classmethod.jp/articles/agentcore-gateway-as-mcp-gateway-with-user-permissions/",
+      "title": "Amazon Bedrock AgentCore GatewayをMCP Gatewayとして使えるか、本人の権限でSaaSを呼ぶ構成で検証してみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-14",
+      "category": "エージェント認可",
+      "tags": [
+        "MCP",
+        "AgentCore",
+        "SaaS",
+        "DLP"
+      ],
+      "summary": "AgentCore Gatewayを介して利用者本人の権限でSaaSを呼び出し、アクセス制御・流量制限・DLPの要件を検証した。",
+      "reason": "本人の権限でSaaSを呼ぶ設計では、アクセス制御、流量制限、DLPを個別に検証してゲートウェイの採否を判断できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/",
+      "title": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-14",
+      "category": "クラウド障害",
+      "tags": [
+        "Azure",
+        "ストレージ",
+        "可用性"
+      ],
+      "summary": "Azureの世界規模の障害が約11時間で復旧。ストレージ管理コンポーネントのメモリ破損でVMなどにも影響し、根本原因は調査中。",
+      "reason": "ストレージの管理コンポーネントの障害がVMにも波及した事例で、依存関係と復旧計画を見直す材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/",
+      "title": "ヨドバシ、顧客のメアド1043万件流出 外部サービス連携システムに不正アクセス",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-14",
+      "category": "情報漏えい",
+      "tags": [
+        "外部サービス連携",
+        "不正アクセス",
+        "個人情報"
+      ],
+      "summary": "ヨドバシの外部サービス連携システムが不正アクセスを受け、顧客のメールアドレス1043万件が流出した。",
+      "reason": "外部サービスとの連携基盤がアクセスできる顧客データの範囲と、侵害時の影響規模を点検する材料になる。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN40700717/",
+      "url": "https://jvn.jp/jp/JVN40700717/",
+      "title": "決済ナビEC-CUBE決済モジュールにおける複数の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-14",
+      "category": "脆弱性",
+      "tags": [
+        "EC-CUBE",
+        "決済",
+        "EC"
+      ],
+      "summary": "みずほファクターの決済ナビEC-CUBE決済モジュールで、複数の脆弱性が公表された。",
+      "reason": "決済に組み込まれるモジュールのため、EC-CUBE運用者が利用状況と影響範囲を確認する起点になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
+      "title": "Wantedly不正アクセス、勤務先・役職6156件など流出──名刺管理アプリの情報は？ 同社に聞いた",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-14",
+      "category": "情報漏えい",
+      "tags": [
+        "SaaS",
+        "採用管理",
+        "不正アクセス"
+      ],
+      "summary": "Wantedlyへの不正アクセスで、利用者の氏名や勤務先に加え、採用管理システムを使う企業の担当者情報も流出した。",
+      "reason": "採用SaaSの侵害が企業側の担当者情報にも及んだ事例で、委託先に預けるデータを棚卸しする材料になる。"
+    },
+    {
+      "id": "https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html",
+      "url": "https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html",
+      "title": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
+      "source": "Publickey",
+      "published": "2026-12-15",
+      "category": "クラウド統制",
+      "tags": [
+        "機密情報",
+        "NATO",
+        "クラウド調達"
+      ],
+      "summary": "AWS、Azure、Google Cloudが、NATOの制限付き機密情報を扱う承認を取得したと発表した。",
+      "reason": "機密データを扱うクラウドの調達で、各社が承認を得た情報区分を比較する起点になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-14",
+      "category": "AI研究",
+      "tags": [
+        "形式検証",
+        "Lean",
+        "数学"
+      ],
+      "summary": "OpenAIは、社内AIが数学の難問を証明したとする原稿12本とLeanの形式化資料を、研究データとして公開した。",
+      "reason": "AIが生成した証明の主張を、原稿と形式化資料の両方から検討できる事例として読める。"
+    }
+  ]
+}
