@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-16",
+  "articles": [
+    {
+      "id": "https://dev.classmethod.jp/articles/20261215-cc-updates-v2-1-347/",
+      "url": "https://dev.classmethod.jp/articles/20261215-cc-updates-v2-1-347/",
+      "title": "Claude Code v2.1.347 の主要アップデート - /eval-builder の追加と auto mode の許可プロンプト",
+      "source": "DevelopersIO",
+      "published": "2026-12-15",
+      "category": "AI・認可",
+      "tags": [
+        "Claude Code",
+        "AIエージェント",
+        "アクセス制御"
+      ],
+      "summary": "Claude Code v2.1.347で、auto modeがブロックしたコマンドを個別に許可し、次回以降の実行を認められるようになった。",
+      "reason": "その場の許可が次回以降にも適用されるため、エージェントに継続して許可するコマンドの範囲を慎重に判断する必要がある。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/15/2000004026/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004026/",
+      "title": "不正アクセスで停止中の「お名前.com」「ConoHa」レンタルサーバ順次再開へ 新環境に復元 データ侵害の有無は調査中",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-15",
+      "category": "インシデント対応",
+      "tags": [
+        "不正アクセス",
+        "サーバー復旧",
+        "事業継続"
+      ],
+      "summary": "お名前.comとConoHaは、不正アクセスの影響が疑われる環境を使わず、新環境にデータを復元して順次再開する。",
+      "reason": "侵害が疑われる環境を再利用せず、新環境への復元と安全確認を経てサービスを再開する復旧方針が参考になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/15/2000004023/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004023/",
+      "title": "「カクヤス」通販サイトに不正アクセス、129万件分の個人情報漏えい 「7月のセキュリティテストで発見されなかった不備」突かれ",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-15",
+      "category": "情報漏えい",
+      "tags": [
+        "脆弱性",
+        "セキュリティテスト",
+        "Webセキュリティ"
+      ],
+      "summary": "カクヤスの通販サイトで129万件分の個人情報が漏えい。事前のセキュリティテストで発見されなかった不備が悪用された。",
+      "reason": "詳細なテストを実施しても脆弱性が残った事例から、診断範囲や継続的な検証体制を見直す契機になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/15/2000003856/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000003856/",
+      "title": "睡眠が40分減る→フィッシングメールを踏む人が13%増 約1万人で抜き打ち実験 米研究PNAS掲載",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-15",
+      "category": "セキュリティ研究",
+      "tags": [
+        "フィッシング",
+        "人的リスク",
+        "睡眠"
+      ],
+      "summary": "約1万人を対象とした模擬フィッシング実験で、睡眠が40分減るとメールに引っかかる人が13％増えた。",
+      "reason": "睡眠不足とフィッシング被害の関係を定量化しており、夜間対応や勤務体制を含めた人的リスク管理の参考になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/15/2000004030/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004030/",
+      "title": "Google、「Gemini Live」をAIエージェントに進化 会話終了後も作業を継続、日本でも無料提供",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-15",
+      "category": "AIエージェント",
+      "tags": [
+        "Gemini Live",
+        "バックグラウンド実行",
+        "モバイル"
+      ],
+      "summary": "Gemini Liveが複数の作業を並行して受け付け、通話終了後や端末ロック後もバックグラウンドで処理を継続する。",
+      "reason": "端末ロック後も動作するエージェントの登場は、業務端末での実行継続条件や停止方法を検討する材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
+      "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-15",
+      "category": "生成AI運用",
+      "tags": [
+        "ChatGPT",
+        "Codex",
+        "利用枠"
+      ],
+      "summary": "ChatGPTのChatとWorkが統合され、Plus、Pro、BusinessではCodexと利用枠を共用する。",
+      "reason": "対話や資料作成とコーディングが利用枠を共有するため、組織内の利用計画や上限到達時の業務継続に関わる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+      "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表 従来のAI操作より最大26倍高速に",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-15",
+      "category": "AIエージェント",
+      "tags": [
+        "Skydive",
+        "macOS",
+        "マルチモーダルAI"
+      ],
+      "summary": "OpenAIがMac操作機能を発表。画面のライブ映像と音声をモデルに直接入力し、従来方式より最大26倍高速に応答するという。",
+      "reason": "スクリーンショット方式からライブ映像入力への移行が、AIによるデスクトップ操作の応答性能をどう変えるかに注目。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/15/2000004028/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004028/",
+      "title": "ANA会員サービス再開、初回はキャッシュクリア必要 不正アクセス検知で12日から停止",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-15",
+      "category": "サービス復旧",
+      "tags": [
+        "不正アクセス",
+        "キャッシュ",
+        "再ログイン"
+      ],
+      "summary": "ANAが不正アクセス検知で停止した会員サービスを再開。Webではキャッシュ削除、アプリでは再ログインが必要となる。",
+      "reason": "サービス復旧時に利用者側で必要となる操作を、Webとアプリに分けて案内する実例として参考になる。"
+    },
+    {
+      "id": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
+      "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
+      "title": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
+      "source": "Publickey",
+      "published": "2026-12-16",
+      "category": "技術標準",
+      "tags": [
+        "RISC-V",
+        "ISO/IEC",
+        "CPU"
+      ],
+      "summary": "オープンなCPUアーキテクチャであるRISC-Vの命令セットアーキテクチャがISO/IEC国際標準として正式承認された。",
+      "reason": "オープンな命令セットの国際標準化は、将来のハードウェア選定や基盤技術の動向を考えるうえで重要な節目となる。"
+    },
+    {
+      "id": "https://jvn.jp/vu/JVNVU90818181/",
+      "url": "https://jvn.jp/vu/JVNVU90818181/",
+      "title": "キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-10",
+      "category": "脆弱性",
+      "tags": [
+        "キーエンス",
+        "Use After Free",
+        "メモリ安全性"
+      ],
+      "summary": "キーエンス製のKV STUDIOおよびKV REPLAY VIEWERに、解放済みメモリ使用の脆弱性が公表された。",
+      "reason": "対象製品と脆弱性の種類が明示されており、導入環境の棚卸しや対応要否の確認に役立つ。"
+    }
+  ]
+}
