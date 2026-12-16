@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-17",
+  "articles": [
+    {
+      "id": "https://blog.flatt.tech/entry/redis_cicd_attacked",
+      "url": "https://blog.flatt.tech/entry/redis_cicd_attacked",
+      "title": "Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針",
+      "source": "GMO Flatt Security Blog",
+      "published": "2026-12-17",
+      "category": "サプライチェーン",
+      "tags": [
+        "Redis",
+        "GitHub Actions",
+        "CI/CD",
+        "認証情報"
+      ],
+      "summary": "Redis開発者のGitHubアカウントが悪用され、悪性ワークフローで認証情報が露出。配布物の改ざんは未確認。",
+      "reason": "CI/CDへの侵害と配布物への影響を区別し、依存ソフトウェアの更新判断や認証情報の管理を見直す材料になる。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN57289356/",
+      "url": "https://jvn.jp/jp/JVN57289356/",
+      "title": "Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-16",
+      "category": "脆弱性",
+      "tags": [
+        "LiteLLM",
+        "AI基盤",
+        "アクセス制御"
+      ],
+      "summary": "Berri AIが提供するLiteLLMに、アクセス制限不備の脆弱性が公表された。",
+      "reason": "AI基盤のアクセス制御に関わる問題であり、LiteLLMを採用する組織は影響範囲と対策を優先して確認したい。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN11272932/",
+      "url": "https://jvn.jp/jp/JVN11272932/",
+      "title": "Hinemosにおける認証不備の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-16",
+      "category": "認証・認可",
+      "tags": [
+        "Hinemos",
+        "認証不備",
+        "運用管理"
+      ],
+      "summary": "NTTデータ先端技術が提供するHinemosに、認証不備の脆弱性が公表された。",
+      "reason": "運用管理基盤の認証に関わるため、利用環境の該当状況と管理機能へのアクセス制限を確認する契機になる。"
+    },
+    {
+      "id": "https://jvn.jp/vu/JVNVU92029921/",
+      "url": "https://jvn.jp/vu/JVNVU92029921/",
+      "title": "Apache Tomcatの脆弱性に関するアップデート（2026年12月15日）",
+      "source": "JVN",
+      "published": "2026-12-16",
+      "category": "脆弱性",
+      "tags": [
+        "Apache Tomcat",
+        "Java",
+        "パッチ管理"
+      ],
+      "summary": "Apache Software FoundationがApache Tomcatの17件の脆弱性に関する情報を公開した。",
+      "reason": "複数の脆弱性が同時に公表されており、業務システムで利用するTomcatの棚卸しと更新計画に直結する。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/16/2000004065/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004065/",
+      "title": "SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害 認証情報悪用され社内ファイル名流出",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-16",
+      "category": "不正アクセス",
+      "tags": [
+        "SaaS管理",
+        "認証情報",
+        "情報漏えい"
+      ],
+      "summary": "ジョーシスへの不正アクセスによる二次被害で、コロプラの従業員の氏名など146件を含むファイル名が流出した。",
+      "reason": "SaaS管理サービスの認証情報が悪用された事例から、連携先への権限付与や侵害時の認証情報失効手順を見直せる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/claude-code-sandbox-pem-allowread/",
+      "url": "https://dev.classmethod.jp/articles/claude-code-sandbox-pem-allowread/",
+      "title": "Claude Codeで .pem を拒否するならサンドボックスの allowRead で証明書を許可しよう",
+      "source": "DevelopersIO",
+      "published": "2026-12-16",
+      "category": "AIセキュリティ",
+      "tags": [
+        "Claude Code",
+        "サンドボックス",
+        "証明書",
+        "macOS"
+      ],
+      "summary": "Claude Codeで.pemの読み取りを拒否するとmacOSのルート証明書も読めなくなり、allowReadの追加で解消した。",
+      "reason": "秘密鍵を保護する読み取り拒否を維持しながら、必要な証明書のパスだけを許可してCLIの通信障害を防ぐ設計を学べる。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN11335265/",
+      "url": "https://jvn.jp/jp/JVN11335265/",
+      "title": "NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
+      "source": "JVN",
+      "published": "2026-12-16",
+      "category": "端末セキュリティ",
+      "tags": [
+        "Android",
+        "Verified Boot",
+        "鍵管理"
+      ],
+      "summary": "NEC製の複数のタブレットで、Android Verified BootにAOSPの公開テスト用鍵が使われていた。",
+      "reason": "端末の起動時検証に使う鍵の管理が重要だと分かる事例で、企業端末の調達やセキュリティ評価に役立つ。"
+    },
+    {
+      "id": "https://jvn.jp/vu/JVNVU91150771/",
+      "url": "https://jvn.jp/vu/JVNVU91150771/",
+      "title": "SmartOSの複数のバージョンにおけるOSコマンドインジェクションの脆弱性",
+      "source": "JVN",
+      "published": "2026-12-16",
+      "category": "脆弱性",
+      "tags": [
+        "SmartOS",
+        "OSコマンドインジェクション"
+      ],
+      "summary": "SmartOSの複数バージョンにおけるOSコマンドインジェクションの脆弱性が公表された。",
+      "reason": "OSコマンドの実行に関わる脆弱性であり、対象バージョンの特定と対策の確認を優先する価値がある。"
+    },
+    {
+      "id": "https://www.jpcert.or.jp/wr/2026/wr261216.html",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html",
+      "title": "Weekly Report: Sambaに複数の脆弱性",
+      "source": "JPCERT/CC",
+      "published": "2026-12-16",
+      "category": "脆弱性",
+      "tags": [
+        "Samba",
+        "ファイル共有",
+        "インフラ"
+      ],
+      "summary": "Sambaに複数の脆弱性があることが週次レポートで取り上げられた。",
+      "reason": "社内のファイル共有基盤でSambaを利用している場合、対象環境の洗い出しと更新要否の確認に役立つ。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-16",
+      "category": "AIエージェント",
+      "tags": [
+        "ChatGPT",
+        "dot",
+        "メール連携",
+        "代理送信"
+      ],
+      "summary": "ChatGPT PlusでAIエージェントへのメールによる業務依頼を順次提供。転送やCCで依頼でき、第三者への代理送信も可能。",
+      "reason": "メールを入口にAIが外部へ代理送信できるため、業務メールの転送範囲や送信前の承認ルールを検討する材料になる。"
+    }
+  ]
+}
