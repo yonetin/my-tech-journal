@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-18",
+  "articles": [
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/",
+      "title": "PHPにまた「緊急」脆弱性、17日夜修正版公開へ サポート中の全バージョンに影響",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-17",
+      "category": "脆弱性",
+      "tags": [
+        "PHP",
+        "緊急",
+        "パッチ管理"
+      ],
+      "summary": "PHPのサポート中の全バージョンに緊急の脆弱性。悪用には既定以外の設定か一般的でない構成が必要とされる。",
+      "reason": "影響範囲が広く、自社環境の設定と構成を確認し、修正版の適用優先度を判断する必要がある。"
+    },
+    {
+      "id": "https://www.jpcert.or.jp/at/2026/at260040.html",
+      "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
+      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)",
+      "source": "JPCERT/CC",
+      "published": "2026-12-17",
+      "category": "脆弱性",
+      "tags": [
+        "Cisco",
+        "ASA",
+        "FTD",
+        "CVE-2026-131524"
+      ],
+      "summary": "Cisco Secure Firewall ASAおよびSecure FTDのヒープバッファーオーバーフロー脆弱性について注意喚起が出た。",
+      "reason": "企業のネットワーク防御を担う機器が対象であり、導入機器の該当状況と対策を優先して確認したい。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+      "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-17",
+      "category": "AIセキュリティ",
+      "tags": [
+        "Gemini Titanium",
+        "脆弱性診断",
+        "生成AI"
+      ],
+      "summary": "Googleがサイバー防御特化型AIを発表。先行テストで48時間に100件超の未知の脆弱性を発見し、提供先は審査済み組織に限定する。",
+      "reason": "脆弱性の発見・検証からパッチ生成までを担うAIの能力と、悪用防止に向けた提供制限の両面に注目できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/",
+      "title": "伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい 顧客システムに侵入試みた形跡も",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-17",
+      "category": "認証情報漏えい",
+      "tags": [
+        "StageCrew",
+        "クラウド",
+        "不正アクセス"
+      ],
+      "summary": "StageCrewで認証情報の一部が漏えい。同じIPアドレスから契約企業の別システムへの侵入も試みられ、サービスは全面停止した。",
+      "reason": "委託先での認証情報漏えい時に、関連システムのアクセスログまで調査範囲を広げる必要性を示す事例。"
+    },
+    {
+      "id": "https://jvn.jp/vu/JVNVU91053774/",
+      "url": "https://jvn.jp/vu/JVNVU91053774/",
+      "title": "三菱電機製GX Works3における認証回避の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-17",
+      "category": "認証回避",
+      "tags": [
+        "三菱電機",
+        "GX Works3",
+        "認証"
+      ],
+      "summary": "三菱電機のGX Works3で、ブロックパスワード設定機能に認証回避の脆弱性が公表された。",
+      "reason": "パスワードによる保護を前提とした運用に関わるため、対象機能の利用状況と保護策を確認したい。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/nemotron-lightning-small-red-teaming-web/",
+      "url": "https://dev.classmethod.jp/articles/nemotron-lightning-small-red-teaming-web/",
+      "title": "NVIDIA Nemotron 3.5 Lightning を Red Teaming 向けに仕立てられるか試してみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-17",
+      "category": "AIセキュリティ",
+      "tags": [
+        "Nemotron",
+        "LoRA",
+        "CVE-Bench",
+        "モデル評価"
+      ],
+      "summary": "Web脆弱性検証向けのLoRA学習で自前課題の成功数は6件から107件に増えたが、実在CVEを扱う評価では学習前を下回った。",
+      "reason": "脆弱性検証用AIの採用判断では、自前課題の成績に加え、実在する脆弱性を使った外部評価で汎化性能を確認したい。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
+      "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委が指導",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-17",
+      "category": "脆弱性管理",
+      "tags": [
+        "サポート終了",
+        "リスク評価",
+        "不正アクセス"
+      ],
+      "summary": "タイムズカーでサポート終了フレームワークの既知の脆弱性が悪用された。診断評価や改修規模を理由に約4年間修正を見送っていた。",
+      "reason": "診断の深刻度に加え、サポート終了や未修正期間を考慮して改修の優先順位を見直す材料になる。"
+    },
+    {
+      "id": "https://jvn.jp/vu/JVNVU97767394/",
+      "url": "https://jvn.jp/vu/JVNVU97767394/",
+      "title": "CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性",
+      "source": "JVN",
+      "published": "2026-12-17",
+      "category": "暗号技術",
+      "tags": [
+        "CRYSTALS-Kyber",
+        "CRYSTALS-Dilithium",
+        "Rowhammer"
+      ],
+      "summary": "CRYSTALS-KyberとCRYSTALS-Dilithiumで、Rowhammer攻撃による秘密鍵漏えいの脆弱性が公表された。",
+      "reason": "耐量子暗号の導入検討時に、実行環境やメモリに起因する秘密鍵保護のリスクにも目を向ける契機になる。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN33903110/",
+      "url": "https://jvn.jp/jp/JVN33903110/",
+      "title": "ヤマハ製無線LANアクセスポイントにおける複数の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-17",
+      "category": "脆弱性",
+      "tags": [
+        "ヤマハ",
+        "無線LAN",
+        "ネットワーク機器"
+      ],
+      "summary": "ヤマハ製の無線LANアクセスポイントに複数の脆弱性が公表された。",
+      "reason": "社内や拠点の無線LANを管理する担当者が、設置機器の対象製品への該当状況を確認するきっかけになる。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN10589590/",
+      "url": "https://jvn.jp/jp/JVN10589590/",
+      "title": "GroupSessionにおける複数の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-17",
+      "category": "脆弱性",
+      "tags": [
+        "GroupSession",
+        "グループウェア",
+        "企業IT"
+      ],
+      "summary": "日本トータルシステムが提供するGroupSessionに複数の脆弱性が公表された。",
+      "reason": "社内グループウェアの管理者にとって、利用中のバージョンと脆弱性への対応状況を確認する契機になる。"
+    }
+  ]
+}
