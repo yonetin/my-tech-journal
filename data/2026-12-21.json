@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-21",
+  "articles": [
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/18/2000004178/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004178/",
+      "title": "Node.js 26系に「緊急」脆弱性、遠隔からコード実行の恐れ 今すぐ更新を",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-18",
+      "category": "緊急脆弱性",
+      "tags": [
+        "Node.js",
+        "JSON",
+        "リモートコード実行"
+      ],
+      "summary": "Node.js 26系に緊急の脆弱性。認証なしでJSONを送信するだけで、プロセス停止や任意コード実行の恐れがある。",
+      "reason": "認証不要で遠隔から悪用される恐れがあり、利用バージョンの棚卸しと緊急更新を優先したい。"
+    },
+    {
+      "id": "https://eng-blog.iij.ad.jp/archives/39377",
+      "url": "https://eng-blog.iij.ad.jp/archives/39377",
+      "title": "IIJ SafousでAIエージェントのアクセスを制御してみた",
+      "source": "IIJ Engineers Blog",
+      "published": "2026-12-18",
+      "category": "AIセキュリティ",
+      "tags": [
+        "AIエージェント",
+        "PAM",
+        "プロンプトインジェクション",
+        "Codex"
+      ],
+      "summary": "復旧手順書に隠し指示を仕込んだ実験で、Codexによる管理画面へのアクセスを既存のPAM機能で拒否できた。",
+      "reason": "AIが不正な指示に従った場合にも、既存の特権アクセス管理で操作範囲を制限できることを実証している。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/reinvent2026-report-dat404/",
+      "url": "https://dev.classmethod.jp/articles/reinvent2026-report-dat404/",
+      "title": "[レポート]AI agents for PostgreSQL replication and partitioning に参加してきた #DAT404 #AWSreInvent",
+      "source": "DevelopersIO",
+      "published": "2026-12-20",
+      "category": "AIエージェント",
+      "tags": [
+        "PostgreSQL",
+        "データベース運用",
+        "最小権限"
+      ],
+      "summary": "読み取り専用ツールと社内ルールを組み合わせ、PostgreSQLの論理レプリケーションやパーティショニングを支援するAIを紹介。",
+      "reason": "DB運用にAIを導入する際、読み取り専用の権限で助言に限定し、社内ルールを判断に組み込む設計を採用できる。"
+    },
+    {
+      "id": "https://www.publickey1.jp/blog/26/ipa_2.html",
+      "url": "https://www.publickey1.jp/blog/26/ipa_2.html",
+      "title": "IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘",
+      "source": "Publickey",
+      "published": "2026-12-21",
+      "category": "セキュリティ運用",
+      "tags": [
+        "IPA",
+        "長期休暇",
+        "インシデント対応"
+      ],
+      "summary": "IPAは年末年始の長期休暇に備え、セキュリティ上の対応方針や手順を事前に定めるよう企業経営者らに呼び掛けた。",
+      "reason": "年末年始を目前に、休暇中のインシデント対応方針と手順が整備されているか確認する契機になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+      "title": "1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流出なし",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-19",
+      "category": "認証情報管理",
+      "tags": [
+        "1Password",
+        "GitHub",
+        "ソーシャルエンジニアリング"
+      ],
+      "summary": "1Passwordへの不正アクセスは偽の採用面接が発端。GitHubトークンが悪用され、顧客情報の一部が流出した。",
+      "reason": "採用面接を装う攻撃が開発基盤の認証情報悪用につながった事例で、トークンの権限や管理方法を見直す材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/18/2000004170/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004170/",
+      "title": "SBI系提供の銀行アプリに不正アクセス 脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-18",
+      "category": "脆弱性管理",
+      "tags": [
+        "銀行アプリ",
+        "パッチ管理",
+        "不正アクセス"
+      ],
+      "summary": "銀行アプリの脆弱性を認識後、13社中8社で修正が完了した一方、未適用の5行で不正アクセスが発生した。",
+      "reason": "複数企業に提供するシステムで、修正の適用状況を顧客単位で追跡し、未適用期間の対策を決める重要性が分かる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/19/2000004203/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004203/",
+      "title": "えきねっとに不正アクセス、「JRE ID」1万3336人分漏えい ロッカー予約サイトからも1694人分",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-19",
+      "category": "認証基盤",
+      "tags": [
+        "JRE ID",
+        "ID連携",
+        "インシデント対応"
+      ],
+      "summary": "えきねっとなどでJRE IDが漏えい。両サービスでログインを一時停止し、えきねっとでは代替の認証方法を導入した。",
+      "reason": "共通IDの利用停止が複数サービスに及ぶ場合に備え、代替認証とログイン再開の手順を検討できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-20",
+      "category": "AIガバナンス",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "LLM研究"
+      ],
+      "summary": "Anthropicは次期Claude OpusでLLMの事前学習に関する研究を制限する。社内研究用モデルは対象外となる。",
+      "reason": "公開モデルに研究開発上の制限が加わるため、LLM研究でのモデル選定や利用範囲を再検討する材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
+      "title": "メルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-18",
+      "category": "APIセキュリティ",
+      "tags": [
+        "API",
+        "設定不備",
+        "個人情報保護"
+      ],
+      "summary": "メルカリグループ3社のサービス利用状況を管理する社内システムで、APIの設定不備により7216人分の顧客情報が流出した可能性がある。",
+      "reason": "複数サービスの顧客情報を集約する社内システムについて、API設定とアクセス範囲を再点検する契機になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-20",
+      "category": "AI安全性",
+      "tags": [
+        "Google DeepMind",
+        "解釈可能性",
+        "AIリスク評価"
+      ],
+      "summary": "Google DeepMindのAI安全性研究責任者が退社を発表。AIの高度化に安全性研究や推論過程の監視が追い付かないと指摘した。",
+      "reason": "AIエージェントの自律性を高める際に、推論過程の監視や安全性評価の限界を考える視点を得られる。"
+    }
+  ]
+}
