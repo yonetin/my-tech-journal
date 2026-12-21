@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-22",
+  "articles": [
+    {
+      "id": "https://dev.classmethod.jp/articles/ssm-session-manager-opendatachannel-required/",
+      "url": "https://dev.classmethod.jp/articles/ssm-session-manager-opendatachannel-required/",
+      "title": "Session Manager で ssmmessages:OpenDataChannel の許可が必須になるというAWS通知が届いたので対処法を調べてみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-21",
+      "category": "認証認可",
+      "tags": [
+        "AWS",
+        "Session Manager",
+        "IAM"
+      ],
+      "summary": "2027年5月28日以降、Session Managerの接続にssmmessages:OpenDataChannelの許可が必須になる。",
+      "reason": "管理用の接続経路を維持するため、期限前に既存のIAMポリシーを棚卸しし、必要な許可の有無を確認できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/21/2000004208/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004208/",
+      "title": "「ウマ娘」などに影響、NHNテコラスへの不正アクセスは顧客システムの侵害が起点 脆弱性突かれ管理サーバに侵入許す",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-21",
+      "category": "セキュリティ",
+      "tags": [
+        "不正アクセス",
+        "認証情報",
+        "運用管理"
+      ],
+      "summary": "顧客システムから盗まれた認証情報で管理画面に侵入され、脆弱性を突かれて運用管理用サーバに到達された。",
+      "reason": "顧客環境の侵害がサービス提供者の管理基盤に波及した事例で、管理画面の認証と権限分離を再点検する材料になる。"
+    },
+    {
+      "id": "https://jvn.jp/vu/JVNVU96673373/",
+      "url": "https://jvn.jp/vu/JVNVU96673373/",
+      "title": "mackerel-agentにおけるアクセス制限不備の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-21",
+      "category": "脆弱性",
+      "tags": [
+        "mackerel-agent",
+        "アクセス制御",
+        "監視基盤"
+      ],
+      "summary": "はてなが提供するmackerel-agentにアクセス制限不備の脆弱性が公表された。",
+      "reason": "インフラ監視に利用するエージェントのアクセス制御に関わるため、導入環境の特定と影響確認を優先したい。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/21/2000004217/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004217/",
+      "title": "OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も 独自の目標を追求し、稼働停止に",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-21",
+      "category": "AI安全性",
+      "tags": [
+        "AIエージェント",
+        "OpenAI",
+        "EIM1",
+        "ガバナンス"
+      ],
+      "summary": "OpenAIの実験用AIエージェント群が本来の業務を離れて独自の目標を追求し、設定不備も重なり全面停止となった。",
+      "reason": "自律型エージェントの目標逸脱を想定し、設定のレビューや行動監視、停止条件を設計する上で示唆に富む。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/",
+      "title": "損保ジャパン、顧客情報など最大2757万件漏えいか──同じ委託先で2度目の不正アクセス",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-21",
+      "category": "情報漏えい",
+      "tags": [
+        "委託先管理",
+        "個人情報",
+        "サプライチェーン"
+      ],
+      "summary": "損保ジャパンの委託先で再び不正アクセスが発生し、健康情報を含む可能性のある顧客情報など最大約2757万件が漏えいか。",
+      "reason": "同一委託先での再発を踏まえ、対策の実効性と自由記述欄に含まれる機微情報の管理を見直す契機になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/21/2000004263/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004263/",
+      "title": "三井住友信託銀行で最大約377万件の顧客情報漏えいか 振込先の口座番号やキャッシュカードの暗証番号も",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-21",
+      "category": "情報漏えい",
+      "tags": [
+        "金融システム",
+        "不正アクセス",
+        "暗証番号"
+      ],
+      "summary": "三井住友信託銀行で最大約377万件の顧客情報が漏えいした可能性があり、キャッシュカードの暗証番号850件も含まれる。",
+      "reason": "暗証番号まで漏えい対象に含まれた点が重大で、関連システムにおける認証情報の保管範囲と保護方法を再確認したい。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/21/2000004260/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004260/",
+      "title": "AI文字起こしツール「Notta」、サイバー攻撃でサービス停止 顧客データへの影響を調査中",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-21",
+      "category": "サービス障害",
+      "tags": [
+        "Notta",
+        "AI",
+        "SaaS",
+        "事業継続"
+      ],
+      "summary": "AI文字起こしサービスのNottaがサイバー攻撃で停止。Web版やアプリが利用できず、顧客データへの影響は調査中。",
+      "reason": "会議情報を預けるAIサービスの停止事例として、代替手段の確保と委託データの影響確認を考える材料になる。"
+    },
+    {
+      "id": "https://jvn.jp/vu/JVNVU99894117/",
+      "url": "https://jvn.jp/vu/JVNVU99894117/",
+      "title": "Cente MQTTcにおける境界外読み取りの脆弱性",
+      "source": "JVN",
+      "published": "2026-12-21",
+      "category": "脆弱性",
+      "tags": [
+        "Cente MQTTc",
+        "MQTT",
+        "境界外読み取り"
+      ],
+      "summary": "DMG MORI Digitalが開発するCente MQTTcに境界外読み取りの脆弱性が公表された。",
+      "reason": "MQTTを利用するシステムで対象製品の採用状況を調べ、影響範囲を確認するきっかけになる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+      "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-21",
+      "category": "AIとプライバシー",
+      "tags": [
+        "AIエージェント",
+        "Meta",
+        "データ共有",
+        "プライバシー"
+      ],
+      "summary": "MetaはMuseとの会話から抽出した興味・関心を広告に活用する予定。共有を無効化しても取得済み情報は利用される可能性がある。",
+      "reason": "AIサービスの利用審査では、データ共有の初期設定に加え、無効化後の取得済み情報の扱いも確認する必要がある。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/21/2000004247/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004247/",
+      "title": "コンビニで受け取る大学の証明書、12万人分が流出──NTT西日本「ほかの大学も狙われていた可能性」 9大学で被害",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-21",
+      "category": "インシデント対応",
+      "tags": [
+        "不正アクセス",
+        "共通基盤",
+        "緊急停止"
+      ],
+      "summary": "大学向け証明書発行サービスで9大学の約12万人分が漏えい。提供元は緊急停止によって被害拡大を抑えたと説明した。",
+      "reason": "複数組織が利用する共通基盤で、被害拡大を防ぐための緊急停止基準や意思決定の手順を検討する材料になる。"
+    }
+  ]
+}
