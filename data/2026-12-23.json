@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-23",
+  "articles": [
+    {
+      "id": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (公開)",
+      "source": "JPCERT/CC",
+      "published": "2026-12-22",
+      "category": "脆弱性",
+      "tags": [
+        "Movable Type",
+        "CMS",
+        "CVE"
+      ],
+      "summary": "Movable Typeに4件の脆弱性が公表され、注意喚起が出された。",
+      "reason": "企業サイトの運用担当者が、対象となる4件のCVEを把握し、自社環境への影響を確認する契機になる。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN76673568/",
+      "url": "https://jvn.jp/jp/JVN76673568/",
+      "title": "WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-22",
+      "category": "認証認可",
+      "tags": [
+        "WordPress",
+        "Yoast SEO",
+        "アクセス制御"
+      ],
+      "summary": "WordPress用プラグインのYoast SEO Freeに権限チェック欠如の脆弱性が公表された。",
+      "reason": "認可処理の不備に直結する脆弱性であり、導入済みプラグインの棚卸しと影響確認を優先したい。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/ios-ipados-security-updates-202612/",
+      "url": "https://dev.classmethod.jp/articles/ios-ipados-security-updates-202612/",
+      "title": "2026年8月〜12月のiOS/iPadOSのセキュリティアップデートを調べてみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-22",
+      "category": "端末セキュリティ",
+      "tags": [
+        "iOS",
+        "iPadOS",
+        "CVE",
+        "端末管理"
+      ],
+      "summary": "iOS・iPadOSの更新20件中17件がCVE対応を含み、悪用の可能性が記載されたCVEは2件だった。",
+      "reason": "CoreGraphicsとMobileBackupの脆弱性への対応状況と旧OS系統の最終更新を照合し、管理端末の更新優先度を判断できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/",
+      "title": "AIに買い物を頼む人、何を買っている？ 最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22",
+      "category": "AIエージェント",
+      "tags": [
+        "AI決済",
+        "監査",
+        "bot判定"
+      ],
+      "summary": "AI専用プリペイドカードで、bot判定による決済拒否や、明細から決済したAIを識別できない問題が判明した。",
+      "reason": "決済を委任する際に、エージェント単位の操作記録と決済拒否時の代替手段を設計する必要性が分かる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/22/2000004294/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004294/",
+      "title": "「e-Tax」26日に一時停止 セコムトラストのサーバ証明書更新 失効ギリギリで",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22",
+      "category": "証明書管理",
+      "tags": [
+        "TLS",
+        "サーバ証明書",
+        "e-Tax"
+      ],
+      "summary": "e-Taxがサーバ証明書の失効期限直前に更新を実施するため、26日にサービスを一時停止する。",
+      "reason": "証明書の失効期限とサービス停止を伴う更新作業の関係から、自社の更新日程や作業余裕を再点検できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/",
+      "title": "マイナポータルに不正アクセス 自治体への電子申請など一部停止 デジタル相が明らかに",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22",
+      "category": "不正アクセス",
+      "tags": [
+        "マイナポータル",
+        "行政システム",
+        "事業継続"
+      ],
+      "summary": "マイナポータル関連システムへの不正アクセスで電子申請の一部が停止。個人情報への影響は調査中。",
+      "reason": "行政サービスへの依存が業務継続に与える影響を踏まえ、電子申請停止時の代替手順を確認する材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+      "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22",
+      "category": "AIエージェント",
+      "tags": [
+        "Muse",
+        "エージェント連携",
+        "情報共有"
+      ],
+      "summary": "MetaがAIエージェント同士で日程調整や共同作業を代行する機能を発表。相手ごとに共有ルールを設定できる。",
+      "reason": "複数のエージェントが連携する環境で、接続相手に応じて情報の共有範囲を制御する設計例として注目できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+      "title": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新 チームの規模も半分に",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22",
+      "category": "AI開発",
+      "tags": [
+        "コーディングエージェント",
+        "SDLC",
+        "企業システム"
+      ],
+      "summary": "保険大手MarshがAIエージェントを前提に開発工程を刷新し、稼働を1年前倒し、コストを約6割削減したと報告。",
+      "reason": "大規模な業務システムで開発工程を再設計した実践報告で、AI導入時の体制や費用対効果を検討する材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/22/2000004282/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004282/",
+      "title": "“顔出しナシのライブ配信”「REALITY」に不正アクセス、ユーザーID最大700万件など閲覧・流出 クリスマス前にサービス停止",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-22",
+      "category": "情報漏えい",
+      "tags": [
+        "REALITY",
+        "不正アクセス",
+        "インシデント対応"
+      ],
+      "summary": "ライブ配信サービスのREALITYが2度の不正アクセスを受け、最大700万件のユーザーIDなどが閲覧・流出した。",
+      "reason": "複数回の侵害とサービス停止を伴う大規模事例として、再侵入の監視や停止判断の基準を見直す契機になる。"
+    },
+    {
+      "id": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+      "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+      "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+      "source": "Publickey",
+      "published": "2026-12-23",
+      "category": "データベース",
+      "tags": [
+        "AWS",
+        "Aurora DSQL",
+        "PITR",
+        "障害復旧"
+      ],
+      "summary": "Amazon Aurora DSQLで、ナノ秒単位で復元時刻を指定できるポイントインタイムリカバリが利用可能になった。",
+      "reason": "分散データベースの採用時に、誤更新からの復旧に必要な時刻指定の精度を評価する材料になる。"
+    }
+  ]
+}
