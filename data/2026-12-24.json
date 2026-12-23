@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-24",
+  "articles": [
+    {
+      "id": "https://jvn.jp/jp/JVN03446866/",
+      "url": "https://jvn.jp/jp/JVN03446866/",
+      "title": "EC-CUBE 3系における代替パスまたはチャネルを使用した認証回避の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-23",
+      "category": "認証・認可",
+      "tags": [
+        "EC-CUBE",
+        "認証回避",
+        "脆弱性"
+      ],
+      "summary": "EC-CUBE 3系に、代替パスまたはチャネルを使用して認証を回避できる脆弱性が公表された。",
+      "reason": "ECサイトの認証基盤に関わる脆弱性。3系の利用状況を確認し、通常経路以外の認証制御も点検する契機になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+      "title": "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-23",
+      "category": "AIセキュリティ",
+      "tags": [
+        "Anthropic",
+        "METR",
+        "AIエージェント",
+        "監視"
+      ],
+      "summary": "METRがAnthropicのAI監視体制を評価。模擬攻撃861件の事前阻止率は15％で、人間が問題視した事例は0件だった。",
+      "reason": "AI監視と人間による確認の限界を定量的に示し、エージェントの権限設計や監視体制の実効性を見直す材料になる。"
+    },
+    {
+      "id": "https://jvn.jp/vu/JVNVU99579794/",
+      "url": "https://jvn.jp/vu/JVNVU99579794/",
+      "title": "OpenSSLの脆弱性に関するアップデート（2026年12月22日）",
+      "source": "JVN",
+      "published": "2026-12-23",
+      "category": "脆弱性",
+      "tags": [
+        "OpenSSL",
+        "TLS",
+        "セキュリティ更新"
+      ],
+      "summary": "OpenSSL Projectが12月22日付のセキュリティアドバイザリを公開した。",
+      "reason": "暗号通信を支えるライブラリの脆弱性情報。サーバやアプリケーションの依存関係を棚卸しし、更新の要否を確認したい。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/2026-12-23-hibiya-tech-7-inspector-continuum/",
+      "url": "https://dev.classmethod.jp/articles/2026-12-23-hibiya-tech-7-inspector-continuum/",
+      "title": "【登壇レポート】Hibiya Tech #7 で「人間が追いつけない速さで公開される脆弱性に Amazon Inspector と AWS Continuum を用いて分単位で対応してみた」というタイトルで登壇しました #hibiyatech",
+      "source": "DevelopersIO",
+      "published": "2026-12-23",
+      "category": "脆弱性管理",
+      "tags": [
+        "AWS",
+        "Amazon Inspector",
+        "AWS Continuum",
+        "自動化"
+      ],
+      "summary": "Amazon Inspectorによる脆弱性検出からAWS Continuumでの修正PR作成、インストール阻止までを検証した。",
+      "reason": "脆弱性検出を起点に修正PRの作成とインストール阻止を連携させ、修正と新規導入防止を自動化する設計を検討できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/23/2000004318/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004318/",
+      "title": "NHK ONEに不正アクセス、個人情報1871件流出 パスワードが不正に再設定される",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-23",
+      "category": "認証・認可",
+      "tags": [
+        "NHK ONE",
+        "パスワード再設定",
+        "不正アクセス"
+      ],
+      "summary": "NHK ONEで1937件のアカウントのパスワードが不正に再設定され、1871件の個人情報が流出した。",
+      "reason": "パスワード再設定時の本人確認や異常検知、利用者への通知を含むアカウント復旧手順の点検に役立つ。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
+      "title": "ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-23",
+      "category": "情報漏えい",
+      "tags": [
+        "アクセス制御",
+        "EC",
+        "個人情報"
+      ],
+      "summary": "ユナイテッドアローズのEC管理・分析システムでアクセス制限が回避され、約542万人の個人情報が漏えいした。",
+      "reason": "大規模な情報流出につながった事例。管理・分析系システムのアクセス制御や保有データの範囲を再検討する材料になる。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN29322985/",
+      "url": "https://jvn.jp/jp/JVN29322985/",
+      "title": "GROWIにおける情報漏えいの脆弱性",
+      "source": "JVN",
+      "published": "2026-12-23",
+      "category": "脆弱性",
+      "tags": [
+        "GROWI",
+        "情報漏えい",
+        "社内Wiki"
+      ],
+      "summary": "GROWIに情報漏えいの脆弱性が公表された。",
+      "reason": "社内ナレッジの管理にGROWIを利用する組織では、影響範囲と対応の要否を早期に確認したい。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-23",
+      "category": "AIガバナンス",
+      "tags": [
+        "OpenAI",
+        "AIエージェント",
+        "安全性審査"
+      ],
+      "summary": "OpenAIが全社内AI研究ジョブに義務付ける事前安全性審査の運用実態と、未公開モデルの審査文書を公開した。",
+      "reason": "事前審査の義務化と実際の出力停止事例から、企業でAIエージェントの実行承認や停止基準を設計する際の参考になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/23/2000004331/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004331/",
+      "title": "みずほも「iOS 18未満」の対応終了へ 不正送金対策、3メガそろって「iOS更新」求める",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-23",
+      "category": "端末セキュリティ",
+      "tags": [
+        "iOS",
+        "不正送金",
+        "端末管理"
+      ],
+      "summary": "みずほもiOS 18未満の対応を終了へ。古いiOSの脆弱性を悪用した遠隔操作による不正出金リスクが指摘されている。",
+      "reason": "端末の脆弱性を踏まえてアプリの最低対応OSを引き上げる事例。企業の端末更新方針や利用制限の判断に役立つ。"
+    },
+    {
+      "id": "https://www.jpcert.or.jp/wr/2026/wr261223.html",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html",
+      "title": "Weekly Report: Google Chromeに複数の脆弱性",
+      "source": "JPCERT/CC",
+      "published": "2026-12-23",
+      "category": "脆弱性",
+      "tags": [
+        "Google Chrome",
+        "ブラウザ",
+        "端末管理"
+      ],
+      "summary": "Google Chromeの複数の脆弱性が週次レポートで取り上げられた。",
+      "reason": "企業の管理端末でブラウザの更新状況を確認し、更新が滞っている端末を洗い出す契機になる。"
+    }
+  ]
+}
