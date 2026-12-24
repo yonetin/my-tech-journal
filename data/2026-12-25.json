@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-25",
+  "articles": [
+    {
+      "id": "https://dev.classmethod.jp/articles/cloudwatch-logs-iam-log-group-arn/",
+      "url": "https://dev.classmethod.jp/articles/cloudwatch-logs-iam-log-group-arn/",
+      "title": "CloudWatch LogsのIAMポリシーでARN末尾が `:*` だけの場合、2027/4/26以降に拒否される操作が出てくるそうなので情報を整理してみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-24",
+      "category": "認証認可",
+      "tags": [
+        "AWS",
+        "IAM",
+        "CloudWatch Logs",
+        "ARN"
+      ],
+      "summary": "2027年4月26日以降、CloudWatch LogsのIAM権限判定が厳格化され、既存ポリシーで一部操作が拒否される可能性がある。",
+      "reason": "ARN末尾が「:*」のみのポリシーを洗い出し、ロググループとログストリームの指定を見直す判断材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+      "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-24",
+      "category": "AIセキュリティ",
+      "tags": [
+        "AIエージェント",
+        "Cloudflare",
+        "WAF",
+        "インシデント対応"
+      ],
+      "summary": "CloudflareがAIエージェントによる攻撃手口を報告。12月1日以降、インシデント対応依頼が3000％増加した。",
+      "reason": "開発用サイトやエラー情報を足掛かりにする攻撃事例から、公開範囲や異常通信の監視体制を再点検できる。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN57662308/",
+      "url": "https://jvn.jp/jp/JVN57662308/",
+      "title": "スマートフォンアプリ「ASTEMPO SMART plus」における認証情報の不十分な保護の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-24",
+      "category": "脆弱性",
+      "tags": [
+        "ASTEMPO SMART plus",
+        "認証情報",
+        "モバイルセキュリティ"
+      ],
+      "summary": "スマートフォンアプリ「ASTEMPO SMART plus」に認証情報の保護が不十分な脆弱性が公表された。",
+      "reason": "認証情報の保護に直接関わる問題であり、導入組織では利用端末の把握と影響確認を優先したい。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/24/2000004361/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004361/",
+      "title": "「お名前.com」サーバにまた不正アクセス、顧客の認証情報取得されたおそれ 一部サービス停止中",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-24",
+      "category": "認証情報漏えい",
+      "tags": [
+        "お名前.com",
+        "不正アクセス",
+        "レンタルサーバー"
+      ],
+      "summary": "お名前.comのサーバで再び不正アクセスが発生。顧客の認証情報が取得された恐れがあり、一部サービスが停止した。",
+      "reason": "全面再開直後の再発であり、利用企業の認証情報管理やインシデント後の復旧判断を見直す契機になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
+      "title": "じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-24",
+      "category": "委託先管理",
+      "tags": [
+        "じゃんぱら",
+        "開発環境",
+        "情報漏えい",
+        "サプライチェーン"
+      ],
+      "summary": "じゃんぱらで委託先の開発環境を経由した不正アクセスにより約78万件の個人情報が漏えい。本人確認書類の番号や口座情報も含む。",
+      "reason": "委託先の開発環境から機密性の高い顧客情報へ到達できる経路やアクセス権限を点検する具体的な事例となる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
+      "title": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか 銀行口座情報も",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-24",
+      "category": "情報漏えい",
+      "tags": [
+        "ドスパラ",
+        "データ保持",
+        "個人情報保護"
+      ],
+      "summary": "ドスパラへの不正アクセスで26年間分、727万人超の顧客情報が漏えいした可能性。銀行口座情報や購入情報も含まれる。",
+      "reason": "長期保管した個人情報の被害規模を踏まえ、保存期間の妥当性や不要データの削除方針を再検討できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/24/2000004368/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004368/",
+      "title": "競輪の基幹システムに不正アクセス、24日の全レース中止 「競輪公式投票CTC」会員情報流出か",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-24",
+      "category": "事業継続",
+      "tags": [
+        "基幹システム",
+        "不正アクセス",
+        "BCP"
+      ],
+      "summary": "競輪の基幹システムへの不正アクセスで24日の全レースが中止に。投票サービスの会員情報も流出した可能性がある。",
+      "reason": "基幹システムの侵害が事業全体の停止に直結した事例であり、業務継続計画や停止判断の検証に役立つ。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
+      "title": "ケンタッキー、最大1745万人分の会員情報流出か 外部データ分析サービスに不正アクセス",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-24",
+      "category": "クラウドセキュリティ",
+      "tags": [
+        "KFC",
+        "外部サービス",
+        "データ分析",
+        "情報漏えい"
+      ],
+      "summary": "外部データ分析サービスへの不正アクセスで、ケンタッキーの最大1745万人分の会員情報が流出した可能性がある。",
+      "reason": "外部分析サービスに連携する会員情報の範囲や、サービスごとの侵害影響を見直す材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/24/2000004359/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004359/",
+      "title": "「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-24",
+      "category": "開発環境保護",
+      "tags": [
+        "不正アクセス",
+        "開発環境",
+        "データ管理"
+      ],
+      "summary": "「ミリシタ」の開発環境への不正アクセスで、最大約50万アカウントの識別番号や購入履歴、IPアドレスなどが漏えいした。",
+      "reason": "開発環境で取り扱う実データの必要性や、識別情報・購入履歴の保護方法を再評価する事例として有用。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
+      "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-24",
+      "category": "AIガバナンス",
+      "tags": [
+        "OpenAI",
+        "AI安全性",
+        "規制",
+        "国際標準"
+      ],
+      "summary": "OpenAIのアルトマンCEOが、最先端AIの能力上限設定や安全性説明資料の提出義務、検査権限を担う米連邦機関の新設を提案した。",
+      "reason": "AIの能力評価や安全性の立証を制度化する提案で、企業のAI導入審査やガバナンス設計の参考になる。"
+    }
+  ]
+}
