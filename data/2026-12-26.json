@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-26",
+  "articles": [
+    {
+      "id": "https://dev.classmethod.jp/articles/hcsec-2026-64-terraform-hash-pinning/",
+      "url": "https://dev.classmethod.jp/articles/hcsec-2026-64-terraform-hash-pinning/",
+      "title": "HCSEC-2026-64 で HashiCorp に何が起きたのか、Terraform と HCP Terraform の利用者向けにまとめてみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-25",
+      "category": "供給網セキュリティ",
+      "tags": [
+        "Terraform",
+        "HashiCorp",
+        "IaC",
+        "ハッシュ固定"
+      ],
+      "summary": "HashiCorpのセキュリティ情報に伴う推奨対応と、Terraform本体やモジュールなどのハッシュ固定方法を解説。",
+      "reason": "ロックファイルで固定できない本体、コンテナイメージ、モジュールを別途ハッシュで固定する設計判断に役立つ。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-25",
+      "category": "AIセキュリティ",
+      "tags": [
+        "AIエージェント",
+        "サイバー攻撃",
+        "Microsoft",
+        "推論コスト"
+      ],
+      "summary": "攻撃者の会話記録からAIエージェントの誤動作や架空データの生成が判明。約16億トークンの推論費用は約30ドルと試算。",
+      "reason": "AIによる攻撃の低コスト化と判断ミスの実例を把握でき、自社の脅威評価やエージェントの権限制御を考える材料になる。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN42431444/",
+      "url": "https://jvn.jp/jp/JVN42431444/",
+      "title": "Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性",
+      "source": "JVN",
+      "published": "2026-12-25",
+      "category": "脆弱性",
+      "tags": [
+        "JPKI",
+        "Android",
+        "公的個人認証",
+        "入力制限"
+      ],
+      "summary": "Android版のJPKI利用者ソフトに、入力リストによる制限が不十分な脆弱性が公表された。",
+      "reason": "公的個人認証に関わるアプリの脆弱性であり、業務端末での利用状況と対策情報を優先的に確認したい。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
+      "title": "セカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-25",
+      "category": "情報漏えい",
+      "tags": [
+        "決済セキュリティ",
+        "ログ管理",
+        "クレジットカード"
+      ],
+      "summary": "セカスト通販でカード情報5.4万件が漏えい。カード番号全桁やセキュリティコードを含む情報を6カ月間ログに記録していた。",
+      "reason": "決済処理のログに機密情報が残る危険性を示す事例。ログ出力項目やマスキング、保存期間の点検に直結する。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
+      "title": "なぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-25",
+      "category": "侵入事例",
+      "tags": [
+        "楽天証券",
+        "ステージング環境",
+        "本番データ",
+        "アクセス管理"
+      ],
+      "summary": "約441万件の個人情報が漏えいした楽天証券の事例から、ステージング環境での本番データ利用や侵入経路を解説。",
+      "reason": "本番データのテスト利用と非公開を想定した環境への侵入を取り上げており、環境分離やデータ管理の見直しに役立つ。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+      "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-25",
+      "category": "決済セキュリティ",
+      "tags": [
+        "非接触決済",
+        "クレジットカード",
+        "脆弱性研究"
+      ],
+      "summary": "米研究チームが、期限切れのクレジットカードを非接触決済で不正利用できるシステムの脆弱性を明らかにした。",
+      "reason": "有効期限を過ぎたカードが決済に使える研究事例から、認証情報の期限確認や決済時の検証設計を再考できる。"
+    },
+    {
+      "id": "https://jvn.jp/vu/JVNVU92356658/",
+      "url": "https://jvn.jp/vu/JVNVU92356658/",
+      "title": "Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性",
+      "source": "JVN",
+      "published": "2026-12-25",
+      "category": "脆弱性",
+      "tags": [
+        "Sleipnir",
+        "iOS",
+        "ブラウザ",
+        "表示偽装"
+      ],
+      "summary": "iPhone・iPad向けSleipnir Mobileに、偽のアドレスバーなどを表示できる脆弱性が公表された。",
+      "reason": "利用者が接続先を判断する表示に関わる問題であり、業務端末のブラウザ管理やフィッシング対策の確認材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/25/2000004396/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004396/",
+      "title": "不正取引被害の「お名前.com」FX用VPS終了 ユーザー領域内に不正プログラム、データ返却不能",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-25",
+      "category": "インフラ運用",
+      "tags": [
+        "VPS",
+        "不正アクセス",
+        "事業継続",
+        "データ保全"
+      ],
+      "summary": "不正取引被害が発生したFX用VPSが終了。利用者領域内の不正プログラムによりデータを返却できない事態となった。",
+      "reason": "サービス侵害後に利用者データを回収できない事例から、外部バックアップやサービス終了時の復旧計画を見直せる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/25/2000004397/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004397/",
+      "title": "オランダ裁判所、MetaのAIグラスの販売を禁止 プライバシー侵害とGDPR違反で",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-25",
+      "category": "AIとプライバシー",
+      "tags": [
+        "AIグラス",
+        "GDPR",
+        "プライバシー",
+        "製品設計"
+      ],
+      "summary": "オランダの裁判所がMetaのAIグラスに販売禁止などの仮処分。撮影を認識しにくい設計やLEDの視認性を問題視した。",
+      "reason": "撮影状態を周囲に伝える設計が法的判断に影響した事例で、AI搭載端末の導入審査やプライバシー設計に参考になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
+      "title": "チューリッヒ生命、個人情報など最大150万件漏えい 解約済みや資料請求者も対象",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-25",
+      "category": "情報漏えい",
+      "tags": [
+        "個人情報保護",
+        "データ保持",
+        "保険システム"
+      ],
+      "summary": "チューリッヒ生命で最大150万件の個人情報などが漏えい。解約済みの顧客や資料請求者も対象となった。",
+      "reason": "契約終了者や見込み顧客の情報も被害対象となり、顧客データの保持期限や削除手順を再点検する契機になる。"
+    }
+  ]
+}
