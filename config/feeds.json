@@ -7,5 +7,7 @@
   { "source": "DevelopersIO", "url": "https://dev.classmethod.jp/feed/" },
   { "source": "IIJ Engineers Blog", "url": "https://eng-blog.iij.ad.jp/feed/" },
   { "source": "GMO Flatt Security Blog", "url": "https://blog.flatt.tech/rss" },
-  { "source": "メルカリエンジニアリングブログ", "url": "https://engineering.mercari.com/blog/feed.xml" }
+  { "source": "メルカリエンジニアリングブログ", "url": "https://engineering.mercari.com/blog/feed.xml" },
+  { "source": "Microsoft Entra Blog", "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-entra-blog" },
+  { "source": "OpenAI News", "url": "https://openai.com/news/rss.xml" }
 ]

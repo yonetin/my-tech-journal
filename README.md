@@ -84,7 +84,7 @@ Viewer は一覧と日付別 JSON の両方を `fetch(..., { cache: 'no-cache' }
 
 ## 収集対象
 
-2026-12-08 に公式ドメイン上の9フィードを実際に取得し、RSS または Atom として読めることを確認しました。
+2026-12-08 に公式ドメイン上の9フィードを実際に取得し、RSS または Atom として読めることを確認しました。 2026-12-26 に Microsoft Entra Blog と OpenAI News を追加し、Windows 上の既存収集処理で取得・解析を確認しました（計11フィード）。
 
 | 媒体 | フィード | 取得件数 |
 | --- | --- | ---: |
@@ -97,6 +97,8 @@ Viewer は一覧と日付別 JSON の両方を `fetch(..., { cache: 'no-cache' }
 | IIJ Engineers Blog | [RSS](https://eng-blog.iij.ad.jp/feed/) | 10 |
 | GMO Flatt Security Blog | [RSS](https://blog.flatt.tech/rss) | 30 |
 | メルカリエンジニアリングブログ | [RSS](https://engineering.mercari.com/blog/feed.xml) | 100 |
+| Microsoft Entra Blog | [RSS](https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-entra-blog) | 20 |
+| OpenAI News | [RSS](https://openai.com/news/rss.xml) | 1492 |
 
 件数は候補期間で絞る前の一回の実測値です。JPCERT/CC の統合版には JVN の新着も含まれるため、JPCERT/CC の個別フィードを使用します。一部の取得に失敗しても成功したフィードで継続します。失敗の媒体と理由は標準エラーに記録され、全媒体から取得できない場合はエラー終了します。収集はフィードに限り、スクレイピングによる代替は行いません。
 
@@ -120,7 +122,7 @@ node scripts/daily.mjs --dry-run
 
 | モード | 動作 |
 | --- | --- |
-| `FeedsOnly` | 9フィードを取得し、媒体別の成功・失敗と件数を表示 |
+| `FeedsOnly` | 11フィードを取得し、媒体別の成功・失敗と件数を表示 |
 | `DryRun`（既定） | 収集、AI 編集、検証まで実施し、公開データは変更せずに件数を表示 |
 | `Write` | 新しい号と一覧をローカルに保存 |
 | `Publish` | Git の作者情報が利用でき、先端が `origin/main` と一致するクリーンな `main` で、対象 JSON のみを commit して push |
