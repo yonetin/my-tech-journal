@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-27",
+  "articles": [
+    {
+      "id": "https://dev.classmethod.jp/articles/hasuto-temporary-admin-role-ssm-automation/",
+      "url": "https://dev.classmethod.jp/articles/hasuto-temporary-admin-role-ssm-automation/",
+      "title": "本番のAdminロールを、承認されたときだけ期限つきで使える仕組みをSSM Automationで作ってみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-26",
+      "category": "認証認可",
+      "tags": [
+        "AWS",
+        "IAM",
+        "SSM Automation",
+        "特権管理"
+      ],
+      "summary": "本番の管理者ロールを通常は利用不可とし、承認時だけ信頼ポリシーに期限付きの許可を追加する仕組みを実装。",
+      "reason": "aws:CurrentTimeを使った期限設定と承認ランブックを組み合わせ、管理者権限の常時付与を解消する設計を具体化できる。"
+    },
+    {
+      "id": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-2-swap-your-vpn-for-zero-trust-access-with/ba-p/4583091",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-2-swap-your-vpn-for-zero-trust-access-with/ba-p/4583091",
+      "title": "Holiday how-to, Part 2: Swap your VPN for Zero Trust access with Microsoft Entra Suite",
+      "source": "Microsoft Entra Blog",
+      "published": "2026-12-22",
+      "category": "ゼロトラスト",
+      "tags": [
+        "Microsoft Entra",
+        "VPN",
+        "アクセス制御",
+        "横展開対策"
+      ],
+      "summary": "VPN接続後に侵害端末がネットワーク内を横移動できるリスクを示し、アプリ単位のアクセスへの移行を解説。",
+      "reason": "認証情報の窃取や端末侵害を想定し、ネットワークへの接続許可を必要なアプリ単位に絞る設計を検討できる。"
+    },
+    {
+      "id": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least/ba-p/4581978",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least/ba-p/4581978",
+      "title": "Holiday how-to, Part 1: Cut access sprawl by automating least privilege with Microsoft Entra Suite",
+      "source": "Microsoft Entra Blog",
+      "published": "2026-12-22",
+      "category": "認証認可",
+      "tags": [
+        "Microsoft Entra",
+        "最小権限",
+        "権限管理",
+        "自動化"
+      ],
+      "summary": "異動やプロジェクト変更、委託契約終了時に古いアクセス権が残る問題を取り上げ、最小権限の自動化を解説。",
+      "reason": "手作業による権限付与と削除漏れを見直し、人員や担当業務の変更に伴う権限管理の自動化を検討できる。"
+    },
+    {
+      "id": "https://jvn.jp/vu/JVNVU92853521/",
+      "url": "https://jvn.jp/vu/JVNVU92853521/",
+      "title": "キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-23",
+      "category": "脆弱性",
+      "tags": [
+        "XXE",
+        "XML",
+        "キーエンス",
+        "産業機器"
+      ],
+      "summary": "キーエンス製Safety Device ConfiguratorにXML外部エンティティ参照の制限が不十分な脆弱性が公表された。",
+      "reason": "産業機器の設定ツールを管理する組織で、対象製品の利用状況とXML処理に関する脆弱性の確認につながる。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN15964389/",
+      "url": "https://jvn.jp/jp/JVN15964389/",
+      "title": "WordPress用プラグインNinja Formsにおける複数の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-23",
+      "category": "脆弱性",
+      "tags": [
+        "WordPress",
+        "Ninja Forms",
+        "プラグイン"
+      ],
+      "summary": "WordPress用フォームプラグインのNinja Formsに複数の脆弱性が公表された。",
+      "reason": "企業サイトのフォーム機能について、対象プラグインの導入状況と脆弱性への対応要否を確認する契機になる。"
+    },
+    {
+      "id": "https://eng-blog.iij.ad.jp/archives/39763",
+      "url": "https://eng-blog.iij.ad.jp/archives/39763",
+      "title": "ドキュメントを読んだ人が最初のテスターになる前にdotで差分を通知しよう",
+      "source": "IIJ Engineers Blog",
+      "published": "2026-12-23",
+      "category": "運用改善",
+      "tags": [
+        "ドキュメント",
+        "差分検知",
+        "テスト",
+        "dot"
+      ],
+      "summary": "システム改修後に手順書と実際の動作が食い違う問題に対し、dotを使って差分を通知する方法を紹介。",
+      "reason": "利用者が手順の不整合に遭遇する前に変更を検知し、運用ドキュメントの更新漏れを防ぐ仕組みを検討できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+      "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-23",
+      "category": "AI安全性",
+      "tags": [
+        "Anthropic",
+        "再帰的自己改善",
+        "AIガバナンス"
+      ],
+      "summary": "新モデルの能力向上研究への利用を14日間制限した試行で、該当利用の割合が前モデルの約12％から約0.3％に低下。",
+      "reason": "AIの用途制限を利用実績で評価する事例。利用率の低下と開発速度への実際の影響を分けて考える材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/24/2000004390/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004390/",
+      "title": "「XServer VPS」全プランの申し込みを一時停止へ 在庫逼迫で 再開は27年3月",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-24",
+      "category": "インフラ運用",
+      "tags": [
+        "VPS",
+        "容量計画",
+        "調達"
+      ],
+      "summary": "XServer VPSは12月28日14時から全プランの新規・追加申し込みを停止。再開は2027年3月1日の予定。",
+      "reason": "既存サーバは利用を継続できる一方、増設には期限があるため、年末から年度末にかけての調達計画を見直せる。"
+    }
+  ]
+}
