@@ -36,6 +36,13 @@ Windows PC で、RSS 収集 → Codex CLI による選定・要約・推薦 → 
 - 記事の文字列は HTML エスケープされ、元記事へのリンクは HTTPS の URL のみ表示されます。
 - データを読み込めない場合は、公開サイトまたは HTTP サーバー経由でのローカル閲覧を案内します。
 
+## 今日の技術探究
+
+- `study.mjs` に固定の学習記事と順番を明示します。初回は Entra 非人間 ID・AI エージェントの Microsoft Learn 4記事。朝刊・過去号とは独立し、収集・編集・配信の処理は変更しません。
+- 読了ボタンでブラウザーの localStorage に記録し、日本時間の同日中は次の課題を表示しません。未読の場合は同じ記事を継続し、全4本の完了で停止します。別端末間で同期せず、外部送信もしません。保存不可・不正な履歴は進捗取得不能として表示します。
+- `npm.cmd test` で固定リスト、JST日付境界、同日重複、日付繰越、完了、不正履歴を検証します。
+- 実画面の追加検証は `node scripts/verify-study.mjs`（Playwright が解決できる場合）。既存の Playwright を使う Windows 環境では `$env:PLAYWRIGHT_MODULE="C:\program1\MyMathLab\node_modules\playwright"` と `$env:PLAYWRIGHT_CHROMIUM_EXECUTABLE="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"` を指定して実行できます。320・390・1280px で朝刊記事数／過去号切替、学習キュー、JST日付、読了・再読み込み・不正履歴を検証します。
+
 ## JSON データ仕様
 
 以下は既存の2号と Viewer から確認した形式です。自動生成した新規号のスキーマは `scripts/validate.mjs` に定義しています。既存の試験配信データは従来の形式で読み込みます。
