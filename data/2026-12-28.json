@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-28",
+  "articles": [
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-27",
+      "category": "AIセキュリティ",
+      "tags": [
+        "プロンプトインジェクション",
+        "LLM",
+        "採用システム"
+      ],
+      "summary": "履歴書20万件の調査で、約100通に1通にAIだけが読み取れる隠し文字が含まれていた。",
+      "reason": "外部文書を処理するAIのセキュリティ評価に、隠し文字によるプロンプトインジェクションを含める根拠になる。"
+    },
+    {
+      "id": "https://dev.classmethod.jp/articles/pipecat-evals-voice-bot-conversation-test/",
+      "url": "https://dev.classmethod.jp/articles/pipecat-evals-voice-bot-conversation-test/",
+      "title": "Pipecat Evalsで、日本語の音声ボットの会話テストを自動化する",
+      "source": "DevelopersIO",
+      "published": "2026-12-27",
+      "category": "AIエージェント",
+      "tags": [
+        "Pipecat Evals",
+        "音声AI",
+        "自動テスト",
+        "Ollama"
+      ],
+      "summary": "日本語の電話予約ボットが登録前に完了を伝える不具合を修正し、会話テストを各10回実行して合格率を確認した。",
+      "reason": "業務処理の完了前にAIが成功を伝える失敗をテストケースに組み込み、反復実行で修正効果を評価できる。"
+    },
+    {
+      "id": "https://openai.com/index/openai-safety-cases-update",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "source": "OpenAI News",
+      "published": "2026-12-22",
+      "category": "AI安全性",
+      "tags": [
+        "AIガバナンス",
+        "アライメント",
+        "監視",
+        "リスク評価"
+      ],
+      "summary": "AIの学習開始・中断を判断するため、アライメント、封じ込め、監視の各側面から安全性を評価する方法を解説。",
+      "reason": "AI基盤の運用で、モデルの挙動、封じ込め、監視能力を稼働開始・中断の判断基準に組み込む参考になる。"
+    }
+  ]
+}
