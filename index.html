@@ -450,22 +450,7 @@ dialog::backdrop{background:#132b4280}
 #issues span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 @media(max-width:350px){.edition button{padding:0 6px;font-size:12px}#current{font-size:14px}}
 
-/* Separate learning queue: never counted among daily news articles. */
 [hidden]{display:none!important}
-.study-queue{margin:15px 0 3px;padding:12px 14px 13px;border:1px solid var(--rule);border-top:3px solid var(--accent);background:#f5f0e4}
-.study-head{display:flex;justify-content:space-between;gap:9px;align-items:baseline;flex-wrap:wrap}
-.study-head h2{font:700 17px/1.45 var(--serif);letter-spacing:.04em}
-.study-progress{color:var(--accent);font-size:12px;font-weight:700}
-.study-course{font-size:11px;color:var(--muted);margin-top:2px}
-.study-title{font:700 17px/1.5 var(--serif);margin-top:8px;overflow-wrap:anywhere}
-.study-focus{font-size:13px;color:var(--muted);line-height:1.65;margin-top:4px}
-.study-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch;margin-top:10px}
-.study-link,.study-mark{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 11px;font-size:13px;font-weight:600}
-.study-link{background:var(--ink);color:var(--paper);flex:1;min-width:142px;text-decoration:none}
-.study-link:hover{color:var(--paper);background:#28445f;text-decoration:none}
-.study-mark{border:1px solid var(--rule);color:var(--accent);background:var(--paper)}
-.study-mark:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.study-privacy{font-size:10px;margin-top:7px;color:var(--muted)}
 </style></head><body>
 <div class="paper">
 <header class="masthead"><h1 lang="en">My Tech Journal</h1></header>
@@ -479,14 +464,6 @@ dialog::backdrop{background:#132b4280}
 <input id="search" type="search" placeholder="記事・推薦理由を検索" aria-label="記事検索">
 <div id="tags" class="tags" aria-label="タグで絞り込み"></div>
 </details>
-<section id="study-queue" class="study-queue" aria-labelledby="study-heading" hidden>
-  <div class="study-head"><h2 id="study-heading">今日の技術探究</h2><span class="study-progress" data-study-progress aria-live="polite"></span></div>
-  <p class="study-course">Entra 非人間 ID・AI エージェント編 · 1日1本 / 10〜15分目安</p>
-  <h3 class="study-title" data-study-title></h3>
-  <p class="study-focus" data-study-focus></p>
-  <div class="study-actions"><a class="study-link" data-study-link target="_blank" rel="noopener noreferrer" hidden>Microsoft Learn で読む ↗</a><button class="study-mark" data-study-mark type="button" hidden>読了 ✓</button></div>
-  <p class="study-privacy">朝刊の日付とは独立。読了記録はこのブラウザーに保存します。</p>
-</section>
 <section id="content"></section>
 </main>
 <footer class="footer">
@@ -586,5 +563,4 @@ async function init(){
 }
 init();
 </script>
-<script type="module" src="./study.mjs"></script>
 </body></html>
