@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-29",
+  "articles": [
+    {
+      "id": "https://dev.classmethod.jp/articles/202612-update-iam-identity-center-multiple-idps/",
+      "url": "https://dev.classmethod.jp/articles/202612-update-iam-identity-center-multiple-idps/",
+      "title": "[アップデート] AWS IAM Identity Center が複数の外部 ID プロバイダーをサポートしたので、Entra ID に加えて Okta を連携してみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-28",
+      "category": "認証・認可",
+      "tags": [
+        "AWS",
+        "IAM Identity Center",
+        "Entra ID",
+        "Okta"
+      ],
+      "summary": "AWS IAM Identity Centerが複数の外部IdPに対応。Entra ID連携済みの環境にOktaを追加して検証した。",
+      "reason": "複数の認証基盤を併用する構成が可能になり、既存IdPを維持したまま別のIdPを追加する際のサインイン挙動を確認できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-28",
+      "category": "AIセキュリティ",
+      "tags": [
+        "Gemini",
+        "AIガバナンス",
+        "耐量子暗号"
+      ],
+      "summary": "GoogleがGeminiの暗号解読目的の利用を制限。最新モデルに専用の安全対策を導入し、耐量子暗号への移行支援は維持する。",
+      "reason": "暗号技術を扱う業務で生成AIを利用する際に、禁止対象と正当な利用の境界や誤拒否の可能性を把握できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
+      "title": "「広告を見ただけ」でiPhoneを乗っ取られる？ 古いiOS狙う攻撃、なぜ急増 専門家に聞く",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-28",
+      "category": "端末セキュリティ",
+      "tags": [
+        "iOS",
+        "マルウェア",
+        "広告攻撃"
+      ],
+      "summary": "古いiOSを狙い、広告の表示やクリックを通じて不正プログラムに感染させる攻撃の実態と対策を専門家が解説。",
+      "reason": "広告表示だけでも感染し得る条件を理解し、企業管理端末のOS更新方針や利用者への注意喚起を見直す材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/28/2000004453/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004453/",
+      "title": "クレディセゾン、不正アクセスで顧客情報が一部漏えいか 「組み込みIDの無効化が完全ではなかった」",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-28",
+      "category": "認証管理",
+      "tags": [
+        "組み込みID",
+        "アクセス制御",
+        "初期侵入"
+      ],
+      "summary": "クレディセゾンへの不正アクセスで、無効化が不完全だった組み込みIDが初期侵入に使われたと推定されている。",
+      "reason": "侵入の起点となった具体的な設定不備が示されており、組み込みIDの無効化が実際に有効かを点検する根拠になる。"
+    }
+  ]
+}
