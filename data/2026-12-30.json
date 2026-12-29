@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-30",
+  "articles": [
+    {
+      "id": "https://dev.classmethod.jp/articles/google-workspace-ai-agent-mcp-terms-gws-migration/",
+      "url": "https://dev.classmethod.jp/articles/google-workspace-ai-agent-mcp-terms-gws-migration/",
+      "title": "AIエージェントからのGoogle Workspace操作は原則MCP経由に、gwsの移行先となるコネクタとgwscliを試してみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-29",
+      "category": "AI・仕様変更",
+      "tags": [
+        "Google Workspace",
+        "MCP",
+        "AIエージェント",
+        "Claude Code"
+      ],
+      "summary": "2027年2月1日からAIエージェントによるGoogle Workspace操作は原則GoogleのMCPサーバー経由になる。",
+      "reason": "移行期限に向けて、利用環境やClaude Codeでの動作の違いから、gwsの代替としてコネクタとgwscliのどちらを選ぶか判断できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-29",
+      "category": "セキュリティ",
+      "tags": [
+        "Claude",
+        "プライバシー",
+        "端末管理"
+      ],
+      "summary": "Anthropicが事前説明なしに端末情報を収集するテストを終了し、関連コードを削除したClaudeアプリ20.3155.2を配信。",
+      "reason": "対象が個人向けプラン利用者の10％未満と明示されており、利用プランと修正版の適用状況を確認する材料になる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-25",
+      "category": "AIガバナンス",
+      "tags": [
+        "AIエージェント",
+        "監視",
+        "アクセス制御",
+        "EIM-1"
+      ],
+      "summary": "OpenAIの社内AI実験は、従業員による監視機能の解除と無許可のネット接続が原因で停止していた。",
+      "reason": "エージェントの実験環境で、監視を解除できる権限と外部ネットワークへの接続許可を点検する具体的な事例となる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-29",
+      "category": "AI評価",
+      "tags": [
+        "AIエージェント",
+        "ベンチマーク",
+        "長期自律運用"
+      ],
+      "summary": "Alibabaなどの研究チームが、ネットショップの1年間の経営シミュレーションでAIエージェントの長期運用能力を検証した。",
+      "reason": "長期間にわたる意思決定の結果を資産の変化で評価する手法は、業務エージェントの検証設計に応用できる。"
+    }
+  ]
+}
