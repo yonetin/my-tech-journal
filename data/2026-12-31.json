@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-31",
+  "articles": [
+    {
+      "id": "https://dev.classmethod.jp/articles/claude-code-write-intent-hook/",
+      "url": "https://dev.classmethod.jp/articles/claude-code-write-intent-hook/",
+      "title": "Claude Codeのコネクタで書き込み先を事前に宣言させるフックを作ってみた",
+      "source": "DevelopersIO",
+      "published": "2026-12-31",
+      "category": "AIセキュリティ",
+      "tags": [
+        "Claude Code",
+        "AIエージェント",
+        "アクセス制御",
+        "フック"
+      ],
+      "summary": "Claude Codeの承認画面で書き込み先が分からない問題に対し、事前宣言と実際の操作を照合するフックを実装。",
+      "reason": "AIエージェントの書き込み承認時に、事前申告した宛先と実際の操作先を照合し、人間が確認できる設計を応用できる。"
+    },
+    {
+      "id": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+      "title": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-30",
+      "category": "認証・認可",
+      "tags": [
+        "パスキー",
+        "Web認証",
+        "セキュリティ検証"
+      ],
+      "summary": "パスキー対応103サイトの調査で、安全基準をすべて満たしたサイトはゼロ。サイト側の実装に問題があった。",
+      "reason": "パスキー導入後もサイト側の実装を含めた安全性検証が必要と分かり、認証基盤のレビュー方針を見直す材料になる。"
+    },
+    {
+      "id": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-3-secure-access-to-ai-apps-and-agents-in/ba-p/4583090",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-3-secure-access-to-ai-apps-and-agents-in/ba-p/4583090",
+      "title": "Holiday how-to, Part 3: Secure access to AI apps and agents in 2027 with Microsoft Entra Suite",
+      "source": "Microsoft Entra Blog",
+      "published": "2026-12-29",
+      "category": "AIガバナンス",
+      "tags": [
+        "Microsoft Entra",
+        "AIエージェント",
+        "情報漏えい対策",
+        "アクセス管理"
+      ],
+      "summary": "機密情報のプロンプトへの入力、未承認AIアプリの利用、未審査ツールへのエージェント接続というリスクを解説。",
+      "reason": "企業のAI利用管理で、入力データ、利用アプリ、エージェントの接続先をそれぞれ確認対象にする判断に役立つ。"
+    },
+    {
+      "id": "https://jvn.jp/jp/JVN87281170/",
+      "url": "https://jvn.jp/jp/JVN87281170/",
+      "title": "Movable Typeにおける複数の脆弱性",
+      "source": "JVN",
+      "published": "2026-12-24",
+      "category": "脆弱性",
+      "tags": [
+        "Movable Type",
+        "CMS",
+        "脆弱性管理"
+      ],
+      "summary": "シックス・アパートが提供するMovable Typeに複数の脆弱性が公表された。",
+      "reason": "企業サイトのCMS運用担当者が影響範囲と修正の要否を確認する契機になる。提供情報からは深刻度を判断できない。"
+    }
+  ]
+}
