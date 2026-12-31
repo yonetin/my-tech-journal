@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-01",
+  "articles": [
+    {
+      "id": "https://dev.classmethod.jp/articles/claude-code-disable-sideload-flags-cloud-connectors/",
+      "url": "https://dev.classmethod.jp/articles/claude-code-disable-sideload-flags-cloud-connectors/",
+      "title": "disableSideloadFlagsをtrueにするとClaude Codeのクラウドセッションでコネクタが使えなくなる",
+      "source": "DevelopersIO",
+      "published": "2026-12-31",
+      "category": "AIセキュリティ",
+      "tags": [
+        "Claude Code",
+        "MCP",
+        "アクセス制御",
+        "AIエージェント"
+      ],
+      "summary": "Claude CodeでdisableSideloadFlagsを有効にすると、クラウドセッションのコネクタが利用できなくなることを確認。",
+      "reason": "MCPの許可リストだけではプラグインの読み込みを防げないため、コネクタの利用要件と併せて制御方針を判断できる。"
+    }
+  ]
+}
