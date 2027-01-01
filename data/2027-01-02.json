@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-02",
+  "articles": [
+    {
+      "id": "https://dev.classmethod.jp/articles/github-actions-claude-api-workload-identity-federation/",
+      "url": "https://dev.classmethod.jp/articles/github-actions-claude-api-workload-identity-federation/",
+      "title": "APIキーを保存せずにGitHub ActionsからClaude APIを呼び出せる？Workload Identity Federationで検証してみた",
+      "source": "DevelopersIO",
+      "published": "2027-01-01",
+      "category": "認証・認可",
+      "tags": [
+        "GitHub Actions",
+        "Claude API",
+        "Workload Identity Federation",
+        "シークレット管理"
+      ],
+      "summary": "GitHub ActionsからWIFでClaude APIを呼び出す方法を検証。ブランチ条件やAPIキーの残存時の挙動も確認した。",
+      "reason": "固定APIキーからWIFへの移行時に、許可対象外のブランチからの実行と既存のAPIキー環境変数が残る場合を認証テストに含める判断材料になる。"
+    }
+  ]
+}
